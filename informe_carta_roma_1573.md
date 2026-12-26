@@ -54,6 +54,19 @@ el valor de un signo: `resultados/anclas_guzman.txt`. `analisis/orden_alfabetico
 - **Límite:** los márgenes se vieron antes de escribir el script; es edición, no prueba. Un solo lector. Las cartas de Guzmán no se han transcrito enteras.
 - **Llevado a la lectura y a la página** el mismo día, con permiso: `analisis/tabla_roma_1573_v3.py`, `resultados/transcripcion_v2_zuniga.txt` y `resultados/edicion_zuniga_v2.txt`. La tabla sellada, la v2, la transcripción v1 y la primera edición no cambian.
 
+## Las cartas de Guzmán de Silva, enteras (2026-12-26)
+
+Transcritas las tres (ff. 497, 504 y 566): 113 renglones de cifra y su margen. Archivos: `resultados/transcripcion_v1_guzman.txt`, `resultados/margen_guzman.txt`, `resultados/cotejo_guzman.json`, `analisis/tabla_roma_1573_v4.py`.
+
+- **La clave es la misma (comprobado).** El 91 % de las letras del margen salen al leer la cifra con la tabla v4. Con la tabla sellada, sin añadir nada, el 69 %; la mejor de 200 tablas barajadas, el 12 % (`analisis/cotejar_guzman.py`).
+- **Pasan de inferidos a comprobados:** `2` a (14 veces), `15` o (18) y `vu` «dinero». En el f. 566v la cifra dice «sacarle mas `vu`s y presentes» y el margen, «sacarle m[…]neros y presentes».
+  El signo está retocado y tachado y el margen corta el principio de la palabra; solo sale una vez.
+- **Siguen siendo deducidas seis palabras:** `Zo` effecto, `Ta` christiano, `30` Levante, `ci` amigo, `gro` hasta y `103` quanto. Las cinco primeras no salen en estas cartas. `103` sale una vez («`103` a lo que toca»), pero el margen está cortado ahí.
+- **El orden alfabético se sostiene mejor.** Ninguna excepción entre las 25 palabras de dos letras ni entre las 14 de dos cifras. En las demás hay cuatro: `dru`, 114-117, 128-132 y 147-148. «Hasta» queda ahora entre «guerra» y «hermano» (`analisis/orden_alfabetico_v2.py`).
+- **Corrección de lo publicado:** `Za` no es «duque», sino «duque de Ferrara» (f. 504v: la cifra dice «tio del `Za`» y el margen, «tio del Duque de Ferrara»). «Duque» es `ya`. No afecta a la lectura de la carta de Zúñiga.
+- **Límite:** es edición, no prueba ciega; el margen se tenía a la vista. Un solo lector. `yi` (un duque), `quo` y `108` quedan sin valor completo, porque el margen está cortado.
+- **Pendiente:** llevarlo a la lectura y a la página (solo con permiso). La publicada usa la tabla v3.
+
 ## Lo que es inferido o falta
 
 - **Inferido** por sentido y orden alfabético: 2 a, 15 o; P «pl»; 103 «quanto», gro «hasta», Zo «effecto», Ta «christiano», 30 «Levante», ci «amigo», vu «dinero».
