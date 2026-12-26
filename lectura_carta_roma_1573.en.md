@@ -1,15 +1,15 @@
 # Don Juan de Zúñiga to Don John of Austria, Rome, 9 March 1573: reading
 
-Biblioteca Nacional de España, Mss/783, f. 324r. Reading of 2026-12-26, with the key taken from another letter in the same volume. It still needs to be checked by an expert. [En español](lectura_carta_roma_1573.md).
+Biblioteca Nacional de España, Mss/783, f. 324r. Reading of 2026-12-26, with the key taken from another letter in the same volume. Second version: every sign now has a value, although seven words are deduced. It still needs to be checked by an expert. [En español](lectura_carta_roma_1573.md).
 
 ## In a few words
 
 Don John of Austria has asked the ambassador in Rome to observe Fray Juan Vareli: can his promises be believed? Zúñiga answers that he speaks very well and has managed to trick some Turks into paying their ransom.
-For that very reason he could trick others too. A certain Francisco Acida has also given the ambassador some suspicions. Until he sees otherwise, he will believe that Fray Juan is acting as he should.
+For that very reason he would know how to use the same tricks on the Christians. He seems fond of his own business and of money. A certain Francisco Acida, who calls himself Don John's agent in the Levant, has also given the ambassador some suspicions. Until he sees otherwise, he will believe that Fray Juan is acting as he should.
 
 ## Text
 
-- *Italics*: one sign that stands for a whole word. `( )`: letters missing from the cipher. `{ }`: a letter too many. `[…]`: unread sign.
+- *Italics*: one sign that stands for a whole word. `( )`: letters missing from the cipher. `{ }`: a letter too many.
 - Punctuation, capitals and word division are ours. The spelling is that of the paper. The cipher of this letter does not mark ñ, ç or double letters: we have added them in nine words (ella, esperança, heziessen, engañar, quisiesse, passo, viesse and both times cavallero occurs).
 
 **In clear**
@@ -18,16 +18,16 @@ Ser(enissi)mo Señor. Ocho dias avia que
 
 **In cipher**
 
-estava *aqui* fray Juan Vareli, *quando* recebi la *carta* de *Vuestra Excelencia* (a) en cifra, en que me manda que advierta si en su modo de ablar da muestras que se puede creer lo que promete.
+estava *aqui* fray Juan Vareli, *quando* recebi la *carta* de *Vuestra Excelencia* en cifra, en que me manda que advierta si en su modo de ablar da muestras que se puede creer lo que promete.
 
 La relacion que *Vuestra Excelencia* acusa en {e}sta *carta* no vino con ella, y yo he mirado con atencion a este cavallero, y el sabe tam bien (e) dezir lo que quiere que, estandose a su relacion, no se puede dexar de tener
-mucha esperança de buen […] (b).
+mucha esperança de buen *effecto* (a).
 
-Ha ablado algunas vezes a estos *turco*s (c), y para traerlos a que heziessen el rescate que han ofrecido, ha sido menester usar de mucho artificio y saberlos muy bien engañar; y en esto se ha mostrado *hombre* (c) tan
-astuto que se puede creer que sabria, *quando* quisiesse, usar de la mesma arte con los […]s (b).
+Ha ablado algunas vezes a estos *turco*s, y para traerlos a que heziessen el rescate que han ofrecido, ha sido menester usar de mucho artificio y saberlos muy bien engañar; y en esto se ha mostrado *hombre* tan
+astuto que se puede creer que sabria, *quando* quisiesse, usar de la mesma arte con los *christiano*s (a).
 
-Pareceme […] de su […] y del […] (b), y un Francisco Acida, que dize que es agente de *Vuestra Excelencia* en […] (b), que passo por *aqui* el sabado, me ha puesto algunas sospechas deste cavallero.
-*Vuestra Excelencia* podra mandar ynfor(mar) (d) del de lo que sabe; y *hasta* (c) que yo viesse otra *cosa*, sienpre creere que fray Juan Vareli trata *como* deve; *pero* (c), por cumplir lo que
+Pareceme *amigo* (b) de su *negocio* y del *dinero* (b), y un Francisco Acida, que dize que es agente de *Vuestra Excelencia* en *Levante* (a), que passo por *aqui* el sabado, me ha puesto algunas sospechas deste cavallero.
+*Vuestra Excelencia* podra mandar ynfor(mar) (d) del de lo que sabe; y *hasta* (c) que yo viesse otra *cosa*, sienpre creere que fray Juan Vareli trata *como* deve; *pero*, por cumplir lo que
 *Vuestra Excelencia* me manda, he querido dezir *quanto* (c) he podido entender.
 
 **In clear**
@@ -43,12 +43,12 @@ D(e) V(uestra) Ex(celenci)a mayor servidor que sus ser(enissi)mas manos besa, Do
 Most Serene Lord: For eight days Fray Juan Vareli had been here when I received Your Excellency's letter in cipher, in which you order me to notice whether his way of speaking shows that what he promises can be believed.
 
 The report that Your Excellency mentions in that letter did not come with it. I have observed this knight attentively, and he knows so well how to say what he wants that, if one goes by his account, one cannot help having
-great hope of a good […].
+great hope of a good outcome.
 
 He has spoken several times with these Turks. To bring them to pay the ransom they have offered, it has taken much artifice and knowing very well how to deceive them; and in this he has shown himself so astute a man that one
-may believe he would know, whenever he wished, how to use the same art with the […].
+may believe he would know, whenever he wished, how to use the same art with the Christians.
 
-It seems to me […] of his […] and of the […]. And one Francisco Acida, who says he is Your Excellency's agent in […] and who passed through here on Saturday, has given me some suspicions about this knight. Your Excellency may
+He seems to me fond of his own business and of money. And one Francisco Acida, who says he is Your Excellency's agent in the Levant and who passed through here on Saturday, has given me some suspicions about this knight. Your Excellency may
 order that he be asked what he knows. Until I see otherwise, I shall always believe that Fray Juan Vareli is acting as he should; but, to do what Your Excellency orders, I have wished to say all that I have been able to learn.
 
 May Our Lord keep Your Excellency's most serene person and increase your estate, as I desire. From Rome, 9 March 1573.
@@ -59,16 +59,16 @@ Your Excellency's greatest servant, who kisses your most serene hands, Don Juan 
 
 | Note | Passage | What the paper has | Certainty |
 |:---:|:---|:---|:---:|
-| a | Vuestra Excelencia | the number 183, right after 182, which is "Vuestra Alteza" (Your Highness) in the key | inferred, almost certain |
-| b | the six gaps | word signs that occur only once: `Po`, `Ia`, `ci`, `65`, `vu`, `30` | unread |
-| c | turco, hombre, hasta, pero, quanto | signs that do not occur in the letter that gives the key; they fit by sense and by alphabetical order | inferred, probable |
+| a | effecto, christiano, Levante (outcome, Christian, the Levant) | word signs that occur only here. In alphabetical order they fall between "duque" and "embaxador", right after "christiandad" and right before "libertad" | inferred, very probable |
+| b | amigo, dinero (friend, money) | the same, between "alli" and "año" and between "dicha" and "duque"; other words would fit | inferred, probable |
+| c | hasta, quanto (until, all that) | signs that no text of the time explains; they fit by sense, and "quanto" also by the order | inferred, probable |
 | d | ynfor(mar) del | the paper has "ynfor del"; it looks like a slip by the cipher clerk | inferred |
 | e | tam bien | either "tan bien" (so well) or "también" (also); we prefer "so well" because of the "que" that follows | inferred, probable |
 
-Also, the vowels a, e, o are written here with other numbers (2, 5, 15) than in the letter that gives the key (3, 6, 16). Their value is inferred, but they occur 62 times and always fit.
+Also, the vowels a, e, o are written here with other numbers (2, 5, 15) than in the letter that gives the key (3, 6, 16). Guzmán de Silva's margin confirms the 5; the 2 and the 15 are inferred. Together they occur 62 times and always fit.
 
-Alphabetical order narrows down the gaps. `65` falls between "mucho" and "occasión"; `30`, before "más"; `Ia`, between "Berbería" and "carta". The place where Acida is agent could be "Levante", and the people Fray Juan
-could trick, "christianos". These are conjectures and we keep them out of the text.
+The missing signs have been cleared up with three letters from Guzmán de Silva to Don John of Austria, of 1573 and in the same volume (ff. 497, 504 and 566). They use the same key and carry the decipherment of the time in the margin. That margin gives
+"negocio" (business) and confirms "Vuestra Excelencia", "turco", "hombre", "pero" and "cosa". The other words in notes a, b and c do not occur in the passages we looked at. The sign for "amigo" also looks like the one Guzmán uses for "cri", which makes no sense here.
 
 ## What confirms the reading
 
@@ -92,8 +92,8 @@ That "fray Juan Vareli" is Barelli is inferred, very probable. That Francisco wa
 
 ## Where the key comes from
 
-From the letter that Sancho de Padilla wrote from Genoa on 7 November 1573, in the same volume (ff. 560-561), which keeps its clear text of the time (f. 562). The system and the tests are in the [report](informe_carta_roma_1573.md) (in Spanish).
-The line-by-line edition is in [`resultados/edicion_zuniga.txt`](resultados/edicion_zuniga.txt), and `python3 -I analisis/cotejar.py .` checks that it matches the output of the table letter by letter.
+From the letter that Sancho de Padilla wrote from Genoa on 7 November 1573, in the same volume (ff. 560-561), which keeps its clear text of the time (f. 562). Guzmán de Silva's letters complete it. The system and the tests are in the [report](informe_carta_roma_1573.md) (in Spanish).
+The line-by-line edition is in [`resultados/edicion_zuniga_v2.txt`](resultados/edicion_zuniga_v2.txt), and `python3 -I analisis/cotejar.py .` checks that it matches the output of the table letter by letter.
 
 Images: Biblioteca Nacional de España, Mss/783, CC BY 4.0. Bibliography: C. Rosell, [*Historia del combate naval de Lepanto*](https://archive.org/details/historiadelcomba00roseuoft), 1853;
 G. De Caro, [«Barelli, Giovanni»](https://www.treccani.it/enciclopedia/giovanni-barelli_(Dizionario-Biografico)/), *Dizionario Biografico degli Italiani*, 6, 1964;

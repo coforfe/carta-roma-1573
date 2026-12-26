@@ -1,6 +1,6 @@
 # Carta de don Juan de Zúñiga, Roma, marzo de 1573 (BNE, Mss/783, f. 324r)
 
-Estado a 2026-12-26: **leída**, salvo seis signos. Publicada en https://github.com/coforfe/carta-roma-1573.
+Estado a 2026-12-26: **leída** entera; siete palabras son deducidas. Publicada en https://github.com/coforfe/carta-roma-1573.
 
 ## En pocas líneas
 
@@ -15,7 +15,7 @@ Estado a 2026-12-26: **leída**, salvo seis signos. Publicada en https://github.
 - Letra con marca, grupos con r o l: b br, c cr, d dr, f fr, p pr, t tr; B bl, P pl.
 - Vocales sueltas: a 2 o 3, e 5 o 6, o 15 o 16, u 22. Padilla usa siempre 3, 6, 16; Zúñiga, 2, 5, 15.
 - Palabras enteras: sílabas (Da «aquí», lo «carta», dri «gente»), números de dos cifras (43 «más», 53 «mucho») y de tres con ángulo encima (102 «quando», 148 «su magestad»). Cada serie va por orden alfabético.
-- Una cruz encima anula el signo. Tabla completa: `analisis/tabla_roma_1573.py` (sellada) y `analisis/tabla_roma_1573_v2.py` (ampliada).
+- Una cruz encima anula el signo. Tabla completa: `analisis/tabla_roma_1573.py` (sellada) y `analisis/tabla_roma_1573_v3.py` (ampliada).
 
 ## Pruebas
 
@@ -35,9 +35,9 @@ Estado a 2026-12-26: **leída**, salvo seis signos. Publicada en https://github.
 - **Resultado:** -2,22; la mejor de 200 barajadas, -2,48; la carta de Padilla, -2,04. Superada, con 83 de 460 signos sin valor en la tabla sellada.
 - **Límite:** 62 de esos 83 son la segunda forma de a, e, o (2, 5, 15), que Padilla no usa.
 
-## Los seis signos sin leer (2026-12-26, después de publicar)
+## Los seis signos que faltaban (2026-12-26, después de publicar)
 
-Tres cartas de Guzmán de Silva a don Juan de Austria del mismo tomo (1573, ff. 497, 504 y 566) usan **la misma clave** y llevan al margen el descifrado de la época. Se han copiado solo doce pasajes sueltos, los que dan
+Tres cartas de Guzmán de Silva a don Juan de Austria del mismo tomo (1573, ff. 497, 504 y 566) usan **la misma clave** y llevan al margen el descifrado de la época. Se han copiado solo quince pasajes sueltos, los que dan
 el valor de un signo: `resultados/anclas_guzman.txt`. `analisis/orden_alfabetico.py` comprueba que las palabras con signo propio van por orden alfabético y dice entre cuáles cae cada signo.
 
 | Signo | Valor propuesto | Por qué | Certeza |
@@ -50,14 +50,14 @@ el valor de un signo: `resultados/anclas_guzman.txt`. `analisis/orden_alfabetico
 | `vu` | dinero | entre va «dicha» y Za «duque»; «y del dinero» | inferido, probable |
 
 - El pasaje completo quedaría: «Pareceme amigo de su negocio y del dinero, y un Francisco Acida, que dize que es agente de Vuestra Excelencia en Levante…».
-- **Pasan de inferidos a comprobados** por el margen: pru «hombre», 161 «turco» y si «cosa» (este último, en plural).
+- **Pasan de inferidos a comprobados** por el margen: pru «hombre», 161 «turco», si «cosa», 183 «Vuestra Excelencia», 83 «pero» y el 5 como e.
 - **Límite:** los márgenes se vieron antes de escribir el script; es edición, no prueba. Un solo lector. Las cartas de Guzmán no se han transcrito enteras.
-- **Pendiente:** llevar estos valores a la lectura y a la página publicada, que todavía dicen que hay seis signos sin leer.
+- **Llevado a la lectura y a la página** el mismo día, con permiso: `analisis/tabla_roma_1573_v3.py`, `resultados/transcripcion_v2_zuniga.txt` y `resultados/edicion_zuniga_v2.txt`. La tabla sellada, la v2, la transcripción v1 y la primera edición no cambian.
 
 ## Lo que es inferido o falta
 
-- **Inferido** por sentido y orden alfabético: 2 a, 5 e, 15 o; P «pl»; 183 «Vuestra Excelencia», 161 «turco», 103 «quanto», 83 «pero», gro «hasta», pru «hombre», si «cosa».
-- **Sin leer:** Po, Ia, ci, 65, vu y 30, una vez cada uno. Solo se sabe entre qué palabras caen.
+- **Inferido** por sentido y orden alfabético: 2 a, 15 o; P «pl»; 103 «quanto», gro «hasta», Zo «effecto», Ta «christiano», 30 «Levante», ci «amigo», vu «dinero».
+- **Sin leer:** ningún signo.
 - **Ortografía:** La cifra de esta carta no marca ñ, ç ni letras dobles: las hemos puesto nosotros en nueve palabras (ella, esperança, heziessen, engañar, quisiesse, passo, viesse y las dos veces que sale cavallero). Corregido el 2026-12-26: antes decíamos solo que era la del papel.
 - **Fecha:** «a IX de março 1573»; coincide con el 9 de marzo que da la ficha 11982 de Cyphersolver.
 - **Nombres:** «Juan Vareli» y «Francisco Acida». Leídos solo con la clave (commit 18c9811) y buscados después: el *Dizionario Biografico degli Italiani* tiene a Giovanni Barelli, «Bareli, Vareli», caballero de San Juan, y a
@@ -66,4 +66,4 @@ el valor de un signo: `resultados/anclas_guzman.txt`. `analisis/orden_alfabetico
 - **Lecturas anteriores:** ninguna encontrada (búsqueda del 2026-12-26). Rosell (1853) imprime cartas de este tomo de los ff. 318 y 360, no esta; en la primera, Zúñiga llama a don Juan «Serenísimo Señor» y «V. E.», como aquí.
   Sin consultar: los artículos de J. M. Floristán (1994, 1998) y los tomos 97 y 102 de la *Colección de documentos inéditos*.
 
-Lectura comentada: [español](lectura_carta_roma_1573.md) e [inglés](lectura_carta_roma_1573.en.md). Edición línea a línea: `resultados/edicion_zuniga.txt`; cotejo con la tabla: `analisis/cotejar.py`.
+Lectura comentada: [español](lectura_carta_roma_1573.md) e [inglés](lectura_carta_roma_1573.en.md). Edición línea a línea: `resultados/edicion_zuniga_v2.txt`; cotejo con la tabla: `analisis/cotejar.py`.

@@ -2,6 +2,9 @@
 # lugar | cifra (misma notación) | margen de la época; [ ] lo que tapa o corta el margen
 497r | 3 18+ 12 pru 12b 21+ 14 8b | al hombre lo tengo
 497r | g 36 5 14 12+ 8s 14 4b | y luego en llegan[do]
+497r | 5 14 21s 3 ^183 | [c]uenta a v. ex
+504v | 13' g o- 5 19 21b 83 22 14s | muy cierto, [p]ero vna
+566r | 83 5 12 18+ 4s 14 | [pe]ro el que dan
 504r | g 17s 20s 14 3 Ra g 18+ 4+ ce 1' 5 12 22+ 14 3 bri | y passan [a Cons]tantinopla y que de alli [buelven] a francia
 504v | 4+ 12 Za 22- 12+ 5 14 | [del] Duque de Ferrara, vile en
 504v | zu 4+ 12 Bla | embaxador del emperador

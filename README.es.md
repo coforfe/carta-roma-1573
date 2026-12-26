@@ -2,13 +2,13 @@
 
 [English](README.md) · **Español**
 
-> **Estado: la clave está encontrada y la carta se lee de corrido, salvo seis signos.** La clave se sacó de otra carta del mismo tomo, que conserva su texto en claro de la época, y se comprobó en un trozo guardado aparte. Falta que la revise una persona experta. [Aquí está la lectura](lectura_carta_roma_1573.md).
+> **Estado: la clave está encontrada y la carta se lee entera, con siete palabras deducidas.** La clave se sacó de otra carta del mismo tomo, que conserva su texto en claro de la época, y se comprobó en un trozo guardado aparte. Falta que la revise una persona experta. [Aquí está la lectura](lectura_carta_roma_1573.md).
 
 **Ir a:** [Qué dice](#qué-dice-la-carta-en-español-y-en-inglés) · [La clave y el sistema](#la-clave-y-el-sistema-de-cifrado) · [Cambios recientes](#cambios-recientes-y-conclusiones) · [Pruebas](#todas-las-pruebas-en-orden) · [Lo siguiente](#lo-siguiente) · [Límites](#límites) · [Cómo reproducirlo](#cómo-reproducirlo)
 
 ## Resumen ejecutivo
 
-*Última actualización: 26 de diciembre de 2026, tras las pruebas 1 y 2 y la primera lectura.*
+*Última actualización: 26 de diciembre de 2026, tras la segunda versión de la lectura.*
 
 El 9 de marzo de 1573 don Juan de Zúñiga, embajador de Felipe II en Roma, escribió a don Juan de Austria una carta casi toda en cifra. Se conserva en la Biblioteca Nacional de España (Mss/783, f. 324r). Hemos buscado lecturas anteriores y no hemos encontrado ninguna, sin agotar la búsqueda; no se ha mirado en archivos.
 
@@ -20,7 +20,7 @@ Este es un estudio histórico y lingüístico. «Cifra», «clave» y «descifra
 
 ### Lo que sabemos
 
-- **De qué trata.** Don Juan de Austria quiere saber si puede creer lo que promete fray Juan Vareli. Zúñiga contesta que habla muy bien y que ha sabido engañar a unos turcos para que paguen su rescate: por eso mismo, podría engañar a otros. Mientras no vea otra cosa, se fía de él.
+- **De qué trata.** Don Juan de Austria quiere saber si puede creer lo que promete fray Juan Vareli. Zúñiga contesta que habla muy bien y que ha sabido engañar a unos turcos para que paguen su rescate: por eso mismo, sabría usar las mismas mañas con los cristianos. Le parece amigo de su negocio y del dinero. Mientras no vea otra cosa, se fía de él.
 - **El sistema es muy regular:** el signo da la consonante y una marca da la vocal. Hay además palabras con signo propio.
 - **La clave funciona en texto que no se usó para hacerla.** En el trozo reservado de la carta de Padilla, lo leído se parece un 80 % al texto en claro de la época. Se pedía el 70 %, y la mejor de 200 claves barajadas llegó al 33 % (prueba 1).
 - **La misma clave da castellano en la carta de Zúñiga** (prueba 2). Ya daba valor al 82 % de sus signos antes de leerla.
@@ -28,8 +28,8 @@ Este es un estudio histórico y lingüístico. «Cifra», «clave» y «descifra
 
 ### Lo que no sabemos
 
-- **Seis palabras** con signo propio, que solo salen una vez. Una es el lugar donde Acida decía ser agente de don Juan; otra, con quiénes podría usar fray Juan sus mañas.
-- **Once valores deducidos después:** la otra forma de a, e, o, el grupo «pl» y siete palabras, entre ellas «turco», «hombre» y «Vuestra Excelencia».
+- **Si son exactas siete palabras** que ningún texto de la época nos da. «Effecto», «christiano» y «Levante» son muy probables; «amigo», «dinero», «hasta» y «quanto», probables. Salen del orden alfabético de la clave y del sentido.
+- **Otros tres valores deducidos:** la otra forma de a y de o, y el grupo «pl».
 - **Si fray Juan Vareli es ese Barelli.** Es muy probable, pero inferido. El parentesco entre los dos Acida es una conjetura.
 - **Cuánto falla la transcripción.** La hizo y la repasó el mismo lector, un modelo de Claude.
 
@@ -37,7 +37,7 @@ Es un proyecto hermano de las cartas de 1575 de [París](https://github.com/cofo
 
 ## Qué dice la carta, en español y en inglés
 
-Se conserva la ortografía del papel; la puntuación y las mayúsculas son nuestras. La cifra de esta carta no marca ñ, ç ni letras dobles: las hemos puesto nosotros en nueve palabras (ella, esperança, heziessen, engañar, quisiesse, passo, viesse y las dos veces que sale cavallero). «( )» son letras que faltan o abreviaturas desarrolladas; «{ }», una letra que sobra; «[…]», un signo sin leer. En cursiva, un signo que vale una palabra entera. Lectura de un modelo de Claude, sin revisión experta.
+Se conserva la ortografía del papel; la puntuación y las mayúsculas son nuestras. La cifra de esta carta no marca ñ, ç ni letras dobles: las hemos puesto nosotros en nueve palabras (ella, esperança, heziessen, engañar, quisiesse, passo, viesse y las dos veces que sale cavallero). «( )» son letras que faltan o abreviaturas desarrolladas; «{ }», una letra que sobra. En cursiva, un signo que vale una palabra entera. Lectura de un modelo de Claude, sin revisión experta.
 
 <!-- texto -->
 | Español | Inglés |
@@ -46,9 +46,9 @@ Se conserva la ortografía del papel; la puntuación y las mayúsculas son nuest
 | Ser(enissi)mo Señor. Ocho dias avia que | Most Serene Lord: For eight days |
 | **En cifra** | **In cipher** |
 | estava *aqui* fray Juan Vareli, *quando* recebi la *carta* de *Vuestra Excelencia* en cifra, en que me manda que advierta si en su modo de ablar da muestras que se puede creer lo que promete. | Fray Juan Vareli had been here when I received Your Excellency's letter in cipher, in which you order me to notice whether his way of speaking shows that what he promises can be believed. |
-| La relacion que *Vuestra Excelencia* acusa en {e}sta *carta* no vino con ella, y yo he mirado con atencion a este cavallero, y el sabe tam bien dezir lo que quiere que, estandose a su relacion, no se puede dexar de tener mucha esperança de buen […]. | The report that Your Excellency mentions in that letter did not come with it. I have observed this knight attentively, and he knows so well how to say what he wants that, if one goes by his account, one cannot help having great hope of a good […]. |
-| Ha ablado algunas vezes a estos *turco*s, y para traerlos a que heziessen el rescate que han ofrecido, ha sido menester usar de mucho artificio y saberlos muy bien engañar; y en esto se ha mostrado *hombre* tan astuto que se puede creer que sabria, *quando* quisiesse, usar de la mesma arte con los […]s. | He has spoken several times with these Turks. To bring them to pay the ransom they have offered, it has taken much artifice and knowing very well how to deceive them; and in this he has shown himself so astute a man that one may believe he would know, whenever he wished, how to use the same art with the […]. |
-| Pareceme […] de su […] y del […], y un Francisco Acida, que dize que es agente de *Vuestra Excelencia* en […], que passo por *aqui* el sabado, me ha puesto algunas sospechas deste cavallero. *Vuestra Excelencia* podra mandar ynfor(mar) del de lo que sabe; y *hasta* que yo viesse otra *cosa*, sienpre creere que fray Juan Vareli trata *como* deve; *pero*, por cumplir lo que *Vuestra Excelencia* me manda, he querido dezir *quanto* he podido entender. | It seems to me […] of his […] and of the […]. And one Francisco Acida, who says he is Your Excellency's agent in […] and who passed through here on Saturday, has given me some suspicions about this knight. Your Excellency may order that he be asked what he knows. Until I see otherwise, I shall always believe that Fray Juan Vareli is acting as he should; but, to do what Your Excellency orders, I have wished to say all that I have been able to learn. |
+| La relacion que *Vuestra Excelencia* acusa en {e}sta *carta* no vino con ella, y yo he mirado con atencion a este cavallero, y el sabe tam bien dezir lo que quiere que, estandose a su relacion, no se puede dexar de tener mucha esperança de buen *effecto*. | The report that Your Excellency mentions in that letter did not come with it. I have observed this knight attentively, and he knows so well how to say what he wants that, if one goes by his account, one cannot help having great hope of a good outcome. |
+| Ha ablado algunas vezes a estos *turco*s, y para traerlos a que heziessen el rescate que han ofrecido, ha sido menester usar de mucho artificio y saberlos muy bien engañar; y en esto se ha mostrado *hombre* tan astuto que se puede creer que sabria, *quando* quisiesse, usar de la mesma arte con los *christiano*s. | He has spoken several times with these Turks. To bring them to pay the ransom they have offered, it has taken much artifice and knowing very well how to deceive them; and in this he has shown himself so astute a man that one may believe he would know, whenever he wished, how to use the same art with the Christians. |
+| Pareceme *amigo* de su *negocio* y del *dinero*, y un Francisco Acida, que dize que es agente de *Vuestra Excelencia* en *Levante*, que passo por *aqui* el sabado, me ha puesto algunas sospechas deste cavallero. *Vuestra Excelencia* podra mandar ynfor(mar) del de lo que sabe; y *hasta* que yo viesse otra *cosa*, sienpre creere que fray Juan Vareli trata *como* deve; *pero*, por cumplir lo que *Vuestra Excelencia* me manda, he querido dezir *quanto* he podido entender. | He seems to me fond of his own business and of money. And one Francisco Acida, who says he is Your Excellency's agent in the Levant and who passed through here on Saturday, has given me some suspicions about this knight. Your Excellency may order that he be asked what he knows. Until I see otherwise, I shall always believe that Fray Juan Vareli is acting as he should; but, to do what Your Excellency orders, I have wished to say all that I have been able to learn. |
 | **Sin cifra** | **In clear** |
 | Guarde N(uestro) S(eñor) y acreciente la ser(enissi)ma pers(on)a y estado de V. Ex(celenci)a como yo desseo. De Roma, a IX de março 1573. | May Our Lord keep Your Excellency's most serene person and increase your estate, as I desire. From Rome, 9 March 1573. |
 | **De otra mano** | **In another hand** |
@@ -63,7 +63,7 @@ Con las dudas, la versión en castellano de hoy y las notas sobre los nombres: [
 
 **Qué sistema es.** Una cifra **silábica regular con nomenclátor**, manual, de las que usaban los ministros de Felipe II. Casi todos los signos son una sílaba o una letra. El *nomenclátor* es la lista de palabras con signo propio.
 
-**Cuál es la clave.** Es una tabla de equivalencias, no una palabra secreta. No la hemos encontrado escrita: está **reconstruida** comparando la carta que Sancho de Padilla escribió a don Juan desde Génova el 7 de noviembre de 1573 con su texto en claro de la época. Es distinta de las de 1575 ([París](https://github.com/coforfe/carta-paris-1575) y [Gandía](https://github.com/coforfe/carta-gandia-1575)).
+**Cuál es la clave.** Es una tabla de equivalencias, no una palabra secreta. No la hemos encontrado escrita: está **reconstruida** comparando la carta que Sancho de Padilla escribió a don Juan desde Génova el 7 de noviembre de 1573 con su texto en claro de la época. La completan tres cartas de Guzmán de Silva, también de 1573, que usan la misma clave y llevan el descifrado al margen. Es distinta de las de 1575 ([París](https://github.com/coforfe/carta-paris-1575) y [Gandía](https://github.com/coforfe/carta-gandia-1575)).
 
 ![Arriba, una línea en cifra de la carta de Padilla con el valor de cada signo debajo: -ra que sea necesario hazerse tal de-. Abajo, las mismas palabras en el texto en claro de la época](docs/img/necesario.jpg)
 
@@ -122,27 +122,45 @@ Con las dudas, la versión en castellano de hoy y las notas sobre los nombres: [
 | **pr** | · | `p+` | · | `pb` | · | · |
 | **tr** | `ts` | `t+` | · | · | · | · |
 
-**4. Vocales sueltas.** Hay dos números para a, e, o. Padilla usa siempre el primero y Zúñiga siempre el segundo, cuyo valor es inferido: `3` *`2`* = a · `6` *`5`* = e · `16` *`15`* = o · `22` = u. La y es `g`; una `L` suelta vale a en Padilla.
+**4. Vocales sueltas.** Hay dos números para a, e, o. Padilla usa siempre el primero y Zúñiga siempre el segundo. El margen de Guzmán de Silva confirma el `5`; el `2` y el `15` son inferidos: `3` *`2`* = a · `6` `5` = e · `16` *`15`* = o · `22` = u. La y es `g`; una `L` suelta vale a en Padilla.
 
-**5. Palabras con signo propio.** Las numeradas van por orden alfabético. En cursiva, lo deducido por el sentido y por ese orden; lo demás lo da el texto en claro de la época.
+**5. Palabras con signo propio.** Las numeradas van por orden alfabético. En cursiva, lo deducido por el sentido y por ese orden; lo demás lo dan los textos de la época. Las de dos letras también siguen ese orden, según la consonante y la vocal del signo.
 
 | Serie | Signo y palabra |
 |:---:|:---|
-| Número con ángulo encima | 102 quando · 103 *quanto* · 135 servicio · 148 su magestad · 161 *turco* · 182 vuestra alteza · 183 *vuestra excelencia* |
-| Número de dos cifras | 43 mas · 53 mucho · 53: mucha · 72 occasion · 81 parte · 83 *pero* · 90 porque |
-| Dos letras | `bi` agora · `cu` antes · `co` año · `Da` aqui · `fi` assi · `he` Berveria · `lo` carta · `pe` como · `xo` copia · `se` correo · `gi` cosa · `si` *cosa* · `va` dicha |
-| Tres letras | `flo` estado · `glu` fin · `bri` Francia · `bru` fuerça · `cro` galera · `dri` gente · `fre` governador · `gro` *hasta* · `pru` *hombre* · `dru` particular (?) |
-| Sin leer | `Po` · `Ia` · `ci` · 65 · `vu` · 30 |
+| Número con ángulo encima | 102 quando · 103 *quanto* · 135 servicio · 148 su magestad · 161 turco · 182 vuestra alteza · 183 vuestra excelencia |
+| Número de dos cifras | 30 *Levante* · 43 mas · 53 mucho · 53: mucha · 65 negocio · 72 occasion · 81 parte · 83 pero · 90 porque |
+| Dos letras | `bi` agora · `ci` *amigo* · `cu` antes · `co` año · `Da` aqui · `fi` assi · `he` Berveria · `lo` carta · `Ta` *christiano* · `pe` como · `xo` copia · `se` correo · `gi` cosa · `si` cosa · `va` dicha · `vu` *dinero* · `Zo` *effecto* |
+| Tres letras | `flo` estado · `glu` fin · `bri` Francia · `bru` fuerça · `cro` galera · `dri` gente · `fre` governador · `gro` *hasta* · `pru` hombre · `dru` particular (?) |
+| Solo en Guzmán de Silva | 31 libertad · 36 luego · 73 officio · `ca` alla · `ce` alli · `Ra` Constantinopla · `su` christiandad · `Za` duque · `zu` embaxador · `Bla` emperador · 109 republica |
 
 `53:` lleva dos puntos encima. `gi` y `si` parecen el mismo signo, escrito por dos manos. El (?) de `dru` es porque el texto de la época dice «particulares», pero el orden alfabético pediría algo como «ginoveses».
 
-**Cuánta seguridad hay.** De los 460 signos de la carta de Zúñiga, 377 (82 %) tienen un valor que ya estaba en la clave cerrada antes de leerla; 77 se dedujeron después, 62 de ellos por ser la otra forma de a, e, o; y 6 están sin leer. Eso mide la clave, no los errores al mirar cada signo.
+**Cuánta seguridad hay.** De los 460 signos de la carta de Zúñiga, 377 (82 %) tienen un valor que ya estaba en la clave cerrada antes de leerla; 50 lo tienen por los textos de la época mirados después; y 33 son deducidos: 25 por ser la otra forma de a y o, y ocho más, siete de ellos palabras. Eso mide la clave, no los errores al mirar cada signo.
 
 <!-- /clave -->
 
 ## Cambios recientes y conclusiones
 
 *Lo último, arriba. Los apartados anteriores se conservan debajo, tal como se escribieron.*
+
+---
+
+### Los seis signos que faltaban · 26 de diciembre de 2026
+
+![Arriba, un renglón de la carta de Zúñiga con el valor de cada signo: christianos, pareceme amigo de su negocio y del dinero. En medio, un renglón de Guzmán de Silva: dexando los negocios. Abajo, el margen de esa carta, con las mismas palabras](docs/img/negocio.jpg)
+
+*Arriba, f. 324r, línea 14. En medio, carta de Guzmán de Silva, f. 566v: «dexando los negocios», tachado en el papel. Abajo, su margen, cortado por arriba: «[de]xando los negocios». El signo de «negocio» es el mismo. Fotos: Biblioteca Nacional de España, Mss/783, CC BY 4.0; recortadas, ampliadas y con los valores añadidos.*
+
+**En una frase:** otras tres cartas del mismo tomo usan la misma clave, y con ellas ya no queda ningún signo sin valor.
+
+- **Las cartas** son de Guzmán de Silva a don Juan de Austria, de 1573 (ff. 497, 504 y 566), y llevan al margen el descifrado de la época.
+- **Uno de los seis está comprobado:** `65`, «negocio».
+- **Tres son muy probables:** `Zo` «effecto», `Ta` «christiano» y `30` «Levante». **Dos son probables:** `ci` «amigo» y `vu` «dinero». Son las palabras que piden el orden alfabético de la clave y la frase.
+- **Dos signos estaban mal copiados:** `Po` es `Zo` e `Ia` es `Ta`. La primera transcripción se conserva.
+- **El margen confirma** lo que era deducido: «Vuestra Excelencia», «turco», «hombre», «pero», «cosa» y el 5 como e.
+
+**Lo que no se puede afirmar.** Esto es edición, no una prueba: los márgenes se vieron antes. De esas cartas solo se han leído pasajes sueltos. El signo de «amigo» se parece al que Guzmán usa para «cri», que aquí no da sentido.
 
 ---
 
@@ -175,7 +193,7 @@ La nota de la prueba 2 mide cuánto se parecen las secuencias de letras a las de
 ## Lo siguiente
 
 1. Que una persona experta en paleografía o en la época revise la lectura.
-2. Mirar las cartas de Guzmán de Silva de 1573 del mismo tomo (ff. 497, 504 y 566). Tienen la solución al margen y podrían aclarar los seis signos.
+2. Transcribir enteras las cartas de Guzmán de Silva de 1573 (ff. 497, 504 y 566), por si confirman o corrigen las siete palabras deducidas.
 3. Consultar los artículos de J. M. Floristán sobre Barelli (1994 y 1998) y los tomos 97 y 102 de la *Colección de documentos inéditos*, por si citan la carta.
 4. Una segunda transcripción independiente, a ser posible humana.
 
@@ -194,12 +212,13 @@ La nota de la prueba 2 mide cuánto se parecen las secuencias de letras a las de
 | [`lectura_carta_roma_1573.md`](lectura_carta_roma_1573.md) | **Lectura** seguida, en castellano de hoy, con dudas y notas |
 | [`lectura_carta_roma_1573.en.md`](lectura_carta_roma_1573.en.md) | La misma lectura, en inglés |
 | [`informe_carta_roma_1573.md`](informe_carta_roma_1573.md) | Registro de trabajo: pruebas y decisiones |
-| [`resultados/edicion_zuniga.txt`](resultados/edicion_zuniga.txt) | La edición, línea a línea |
-| [`resultados/transcripcion_v1_zuniga.txt`](resultados/transcripcion_v1_zuniga.txt) | Los signos de la carta de Zúñiga |
+| [`resultados/edicion_zuniga_v2.txt`](resultados/edicion_zuniga_v2.txt) | La edición, línea a línea ([primera versión](resultados/edicion_zuniga.txt)) |
+| [`resultados/transcripcion_v2_zuniga.txt`](resultados/transcripcion_v2_zuniga.txt) | Los signos de la carta de Zúñiga ([primera versión](resultados/transcripcion_v1_zuniga.txt)) |
+| [`resultados/anclas_guzman.txt`](resultados/anclas_guzman.txt) | Pasajes de Guzmán de Silva con su margen de la época |
 | [`resultados/transcripcion_v2_padilla.txt`](resultados/transcripcion_v2_padilla.txt) | Los signos de la carta de Padilla |
 | [`resultados/f562_transcripcion_epoca_estudio.txt`](resultados/f562_transcripcion_epoca_estudio.txt), [`reserva`](resultados/f562_transcripcion_epoca_reserva.txt) | Transcripción del texto en claro de la época |
 | [`analisis/tabla_roma_1573.py`](analisis/tabla_roma_1573.py) | La clave cerrada con que se hicieron las pruebas |
-| [`analisis/tabla_roma_1573_v2.py`](analisis/tabla_roma_1573_v2.py) | Lo añadido después |
+| [`analisis/tabla_roma_1573_v3.py`](analisis/tabla_roma_1573_v3.py) | Lo añadido después (sobre la [v2](analisis/tabla_roma_1573_v2.py)) |
 | [`datos/PROCEDENCIA.md`](datos/PROCEDENCIA.md) | Origen de las fotos: URL, fecha, licencia y SHA-256 |
 
 ## Cómo reproducirlo
@@ -212,13 +231,14 @@ python3 -I analisis/prueba_reserva.py . comprobar
 python3 -I analisis/prueba_zuniga.py .
 python3 -I analisis/leer.py . zuniga
 python3 -I analisis/cotejar.py .
+python3 -I analisis/orden_alfabetico.py .
 ```
 
-La primera orden compara huellas; la segunda y la tercera repiten las pruebas y vuelven a escribir su resultado (la tercera necesita el *Quijote*); la cuarta da la carta sílaba a sílaba con la clave cerrada; la quinta coteja la edición con la clave ampliada. La transcripción la hizo un modelo mirando las imágenes, así que no se repite con un script.
+La primera orden compara huellas; la segunda y la tercera repiten las pruebas y vuelven a escribir su resultado (la tercera necesita el *Quijote*); la cuarta da la carta sílaba a sílaba con la clave cerrada; la quinta coteja la edición con la clave ampliada; la sexta comprueba el orden alfabético de las palabras y las lee junto al margen de Guzmán de Silva. La transcripción la hizo un modelo mirando las imágenes, así que no se repite con un script.
 
 ## Créditos
 
-- Fotografías: Biblioteca Nacional de España, *Documentos relativos a don Juan de Austria*, Mss/783, imágenes 276 y 491 a 494 ([ficha](https://bnedigital.bne.es/bd/es/card?id=96dbbaf0-f5b9-43f1-aaf8-6f1d35c6fdc2)), CC BY 4.0.
+- Fotografías: Biblioteca Nacional de España, *Documentos relativos a don Juan de Austria*, Mss/783, imágenes 276, 435, 436, 442, 443, 491 a 494, 497 y 498 ([ficha](https://bnedigital.bne.es/bd/es/card?id=96dbbaf0-f5b9-43f1-aaf8-6f1d35c6fdc2)), CC BY 4.0.
 - El texto en claro del f. 562, del que sale la clave, es de una mano de la época.
 - La pista de que la carta estaba sin descifrar viene de Cyphersolver ([entrada 11982](https://cyphersolver.com/solve/11982.html)).
 - Sobre Barelli y Acida: G. De Caro, [«Barelli, Giovanni»](https://www.treccani.it/enciclopedia/giovanni-barelli_(Dizionario-Biografico)/), *Dizionario Biografico degli Italiani*, 6, 1964; E. Sola, [«El caballero de Malta Juan Barelli»](https://www.archivodelafrontera.com/archivos/el-caballero-de-malta-juan-barelli-y-sus-propuestas-para-la-conquista-de-grecia-en-1574/), Archivo de la Frontera, 2014.

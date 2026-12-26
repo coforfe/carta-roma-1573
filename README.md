@@ -2,13 +2,13 @@
 
 **English** · [Español](README.es.md)
 
-> **Status: the key has been found and the letter reads as continuous text, except for six signs.** The key was drawn from another letter in the same volume, which survives with its clear text of the time, and tested on a passage that had been set aside. It still needs review by a human expert. [The reading is here](lectura_carta_roma_1573.en.md).
+> **Status: the key has been found and the letter can be read in full, with seven words deduced.** The key was drawn from another letter in the same volume, which survives with its clear text of the time, and tested on a passage that had been set aside. It still needs review by a human expert. [The reading is here](lectura_carta_roma_1573.en.md).
 
 **Go to:** [What it says](#what-the-letter-says-in-spanish-and-english) · [The key and the system](#the-key-and-the-cipher-system) · [Recent changes](#recent-changes-and-conclusions) · [Tests](#all-the-tests-in-order) · [What comes next](#what-comes-next) · [Limits](#limits) · [How to reproduce it](#how-to-reproduce-it)
 
 ## Executive summary
 
-*Last updated: 26 December 2026, after tests 1 and 2 and the first reading.*
+*Last updated: 26 December 2026, after the second version of the reading.*
 
 On 9 March 1573 Don Juan de Zúñiga, Philip II's ambassador in Rome, wrote Don John of Austria a letter that is almost entirely in cipher. It is kept at the Biblioteca Nacional de España (Mss/783, f. 324r). We looked for earlier readings and found none, though the search was not exhaustive; archives have not been searched.
 
@@ -20,7 +20,7 @@ This is a historical and linguistic study. "Cipher", "key" and "decipher" refer 
 
 ### What we know
 
-- **What it is about.** Don John of Austria wants to know whether he can believe what Fray Juan Vareli promises. Zúñiga answers that he speaks very well and has managed to trick some Turks into paying their ransom: for that very reason, he could trick others. Until he sees otherwise, he trusts him.
+- **What it is about.** Don John of Austria wants to know whether he can believe what Fray Juan Vareli promises. Zúñiga answers that he speaks very well and has managed to trick some Turks into paying their ransom: for that very reason, he would know how to use the same tricks on the Christians. He seems fond of his own business and of money. Until he sees otherwise, he trusts him.
 - **The system is very regular:** the sign gives the consonant and a mark gives the vowel. There are also words with a sign of their own.
 - **The key works on text that was not used to make it.** On the passage set aside from Padilla's letter, the reading is 80% similar to the clear text of the time. 70% was required, and the best of 200 shuffled keys reached 33% (test 1).
 - **The same key gives Spanish in Zúñiga's letter** (test 2). It already gave a value to 82% of its signs before we read it.
@@ -28,8 +28,8 @@ This is a historical and linguistic study. "Cipher", "key" and "decipher" refer 
 
 ### What we do not know
 
-- **Six words** with a sign of their own that occur only once. One is the place where Acida claimed to be Don John's agent; another, the people Fray Juan could use his tricks on.
-- **Eleven values deduced afterwards:** the other form of a, e, o, the group "pl" and seven words, among them "turco" (Turk), "hombre" (man) and "Vuestra Excelencia" (Your Excellency).
+- **Whether seven words are exact.** No text of the time gives them to us. "Effecto" (outcome), "christiano" (Christian) and "Levante" (the Levant) are very probable; "amigo" (friend), "dinero" (money), "hasta" (until) and "quanto" (all that), probable. They come from the alphabetical order of the key and from the sense.
+- **Three other deduced values:** the other form of a and of o, and the group "pl".
 - **Whether Fray Juan Vareli is that Barelli.** It is very probable, but inferred. That the two Acidas were related is a conjecture.
 - **How often the transcription is wrong.** The same reader, a Claude model, made it and rechecked it.
 
@@ -37,7 +37,7 @@ It is a sister project of the letters of 1575 from [Paris](https://github.com/co
 
 ## What the letter says, in Spanish and English
 
-The Spanish keeps the spelling of the paper; punctuation and capitals are ours. The cipher of this letter does not mark ñ, ç or double letters: we have added them in nine words (ella, esperança, heziessen, engañar, quisiesse, passo, viesse and both times cavallero occurs). "( )" marks missing letters or expanded abbreviations; "{ }", a letter too many; "[…]", an unread sign. In italics, a sign that stands for a whole word. Reading by a Claude model, without expert review.
+The Spanish keeps the spelling of the paper; punctuation and capitals are ours. The cipher of this letter does not mark ñ, ç or double letters: we have added them in nine words (ella, esperança, heziessen, engañar, quisiesse, passo, viesse and both times cavallero occurs). "( )" marks missing letters or expanded abbreviations; "{ }", a letter too many. In italics, a sign that stands for a whole word. Reading by a Claude model, without expert review.
 
 <!-- texto -->
 | Spanish | English |
@@ -46,9 +46,9 @@ The Spanish keeps the spelling of the paper; punctuation and capitals are ours. 
 | Ser(enissi)mo Señor. Ocho dias avia que | Most Serene Lord: For eight days |
 | **En cifra** | **In cipher** |
 | estava *aqui* fray Juan Vareli, *quando* recebi la *carta* de *Vuestra Excelencia* en cifra, en que me manda que advierta si en su modo de ablar da muestras que se puede creer lo que promete. | Fray Juan Vareli had been here when I received Your Excellency's letter in cipher, in which you order me to notice whether his way of speaking shows that what he promises can be believed. |
-| La relacion que *Vuestra Excelencia* acusa en {e}sta *carta* no vino con ella, y yo he mirado con atencion a este cavallero, y el sabe tam bien dezir lo que quiere que, estandose a su relacion, no se puede dexar de tener mucha esperança de buen […]. | The report that Your Excellency mentions in that letter did not come with it. I have observed this knight attentively, and he knows so well how to say what he wants that, if one goes by his account, one cannot help having great hope of a good […]. |
-| Ha ablado algunas vezes a estos *turco*s, y para traerlos a que heziessen el rescate que han ofrecido, ha sido menester usar de mucho artificio y saberlos muy bien engañar; y en esto se ha mostrado *hombre* tan astuto que se puede creer que sabria, *quando* quisiesse, usar de la mesma arte con los […]s. | He has spoken several times with these Turks. To bring them to pay the ransom they have offered, it has taken much artifice and knowing very well how to deceive them; and in this he has shown himself so astute a man that one may believe he would know, whenever he wished, how to use the same art with the […]. |
-| Pareceme […] de su […] y del […], y un Francisco Acida, que dize que es agente de *Vuestra Excelencia* en […], que passo por *aqui* el sabado, me ha puesto algunas sospechas deste cavallero. *Vuestra Excelencia* podra mandar ynfor(mar) del de lo que sabe; y *hasta* que yo viesse otra *cosa*, sienpre creere que fray Juan Vareli trata *como* deve; *pero*, por cumplir lo que *Vuestra Excelencia* me manda, he querido dezir *quanto* he podido entender. | It seems to me […] of his […] and of the […]. And one Francisco Acida, who says he is Your Excellency's agent in […] and who passed through here on Saturday, has given me some suspicions about this knight. Your Excellency may order that he be asked what he knows. Until I see otherwise, I shall always believe that Fray Juan Vareli is acting as he should; but, to do what Your Excellency orders, I have wished to say all that I have been able to learn. |
+| La relacion que *Vuestra Excelencia* acusa en {e}sta *carta* no vino con ella, y yo he mirado con atencion a este cavallero, y el sabe tam bien dezir lo que quiere que, estandose a su relacion, no se puede dexar de tener mucha esperança de buen *effecto*. | The report that Your Excellency mentions in that letter did not come with it. I have observed this knight attentively, and he knows so well how to say what he wants that, if one goes by his account, one cannot help having great hope of a good outcome. |
+| Ha ablado algunas vezes a estos *turco*s, y para traerlos a que heziessen el rescate que han ofrecido, ha sido menester usar de mucho artificio y saberlos muy bien engañar; y en esto se ha mostrado *hombre* tan astuto que se puede creer que sabria, *quando* quisiesse, usar de la mesma arte con los *christiano*s. | He has spoken several times with these Turks. To bring them to pay the ransom they have offered, it has taken much artifice and knowing very well how to deceive them; and in this he has shown himself so astute a man that one may believe he would know, whenever he wished, how to use the same art with the Christians. |
+| Pareceme *amigo* de su *negocio* y del *dinero*, y un Francisco Acida, que dize que es agente de *Vuestra Excelencia* en *Levante*, que passo por *aqui* el sabado, me ha puesto algunas sospechas deste cavallero. *Vuestra Excelencia* podra mandar ynfor(mar) del de lo que sabe; y *hasta* que yo viesse otra *cosa*, sienpre creere que fray Juan Vareli trata *como* deve; *pero*, por cumplir lo que *Vuestra Excelencia* me manda, he querido dezir *quanto* he podido entender. | He seems to me fond of his own business and of money. And one Francisco Acida, who says he is Your Excellency's agent in the Levant and who passed through here on Saturday, has given me some suspicions about this knight. Your Excellency may order that he be asked what he knows. Until I see otherwise, I shall always believe that Fray Juan Vareli is acting as he should; but, to do what Your Excellency orders, I have wished to say all that I have been able to learn. |
 | **Sin cifra** | **In clear** |
 | Guarde N(uestro) S(eñor) y acreciente la ser(enissi)ma pers(on)a y estado de V. Ex(celenci)a como yo desseo. De Roma, a IX de março 1573. | May Our Lord keep Your Excellency's most serene person and increase your estate, as I desire. From Rome, 9 March 1573. |
 | **De otra mano** | **In another hand** |
@@ -63,7 +63,7 @@ With the doubts and the notes on names: [reading in English](lectura_carta_roma_
 
 **What system it is.** A **regular syllabic cipher with a nomenclator**, done by hand, of the kind used by Philip II's ministers. Almost every sign is a syllable or a letter. The *nomenclator* is the list of words with a sign of their own.
 
-**What the key is.** It is a table of equivalences, not a secret word. We have not found it written down: it was **reconstructed** by comparing the letter Sancho de Padilla wrote to Don John from Genoa on 7 November 1573 with its clear text of the time. It is not one of the keys of 1575 ([Paris](https://github.com/coforfe/carta-paris-1575) and [Gandía](https://github.com/coforfe/carta-gandia-1575)).
+**What the key is.** It is a table of equivalences, not a secret word. We have not found it written down: it was **reconstructed** by comparing the letter Sancho de Padilla wrote to Don John from Genoa on 7 November 1573 with its clear text of the time. Three letters from Guzmán de Silva, also of 1573, complete it: they use the same key and carry the decipherment in the margin. It is not one of the keys of 1575 ([Paris](https://github.com/coforfe/carta-paris-1575) and [Gandía](https://github.com/coforfe/carta-gandia-1575)).
 
 ![Above, a line of cipher from Padilla's letter with the value of each sign below: -ra que sea necesario hazerse tal de-. Below, the same words in the clear text of the time](docs/img/necesario.jpg)
 
@@ -122,27 +122,45 @@ With the doubts and the notes on names: [reading in English](lectura_carta_roma_
 | **pr** | · | `p+` | · | `pb` | · | · |
 | **tr** | `ts` | `t+` | · | · | · | · |
 
-**4. Vowels on their own.** There are two numbers for a, e, o. Padilla always uses the first and Zúñiga always the second, whose value is inferred: `3` *`2`* = a · `6` *`5`* = e · `16` *`15`* = o · `22` = u. The letter y is `g`; a lone `L` is a in Padilla.
+**4. Vowels on their own.** There are two numbers for a, e, o. Padilla always uses the first and Zúñiga always the second. Guzmán de Silva's margin confirms `5`; `2` and `15` are inferred: `3` *`2`* = a · `6` `5` = e · `16` *`15`* = o · `22` = u. The letter y is `g`; a lone `L` is a in Padilla.
 
-**5. Words with a sign of their own.** The numbered ones run in Spanish alphabetical order. In italics, what is deduced from the sense and from that order; the rest is given by the clear text of the time.
+**5. Words with a sign of their own.** The numbered ones run in Spanish alphabetical order. In italics, what is deduced from the sense and from that order; the rest is given by texts of the time. The two-letter ones follow that order too, by the consonant and vowel of the sign.
 
 | Series | Sign and word |
 |:---:|:---|
-| Number with an angle above | 102 quando (when) · 103 *quanto* (how much, all that) · 135 servicio (service) · 148 su magestad (His Majesty) · 161 *turco* (Turk) · 182 vuestra alteza (Your Highness) · 183 *vuestra excelencia* (Your Excellency) |
-| Two-digit number | 43 mas (more) · 53 mucho (much) · 53: mucha (much (f.)) · 72 occasion (occasion) · 81 parte (part) · 83 *pero* (but) · 90 porque (because) |
-| Two letters | `bi` agora (now) · `cu` antes (before) · `co` año (year) · `Da` aqui (here) · `fi` assi (thus) · `he` Berveria (Barbary) · `lo` carta (letter) · `pe` como (like, as) · `xo` copia (copy) · `se` correo (courier) · `gi` cosa (thing) · `si` *cosa* (thing) · `va` dicha (the said (f.)) |
-| Three letters | `flo` estado (state) · `glu` fin (end) · `bri` Francia (France) · `bru` fuerça (force) · `cro` galera (galley) · `dri` gente (people) · `fre` governador (governor) · `gro` *hasta* (until) · `pru` *hombre* (man) · `dru` particular (private person) (?) |
-| Unread | `Po` · `Ia` · `ci` · 65 · `vu` · 30 |
+| Number with an angle above | 102 quando (when) · 103 *quanto* (how much, all that) · 135 servicio (service) · 148 su magestad (His Majesty) · 161 turco (Turk) · 182 vuestra alteza (Your Highness) · 183 vuestra excelencia (Your Excellency) |
+| Two-digit number | 30 *Levante* (the Levant) · 43 mas (more) · 53 mucho (much) · 53: mucha (much (f.)) · 65 negocio (business) · 72 occasion (occasion) · 81 parte (part) · 83 pero (but) · 90 porque (because) |
+| Two letters | `bi` agora (now) · `ci` *amigo* (friend, fond) · `cu` antes (before) · `co` año (year) · `Da` aqui (here) · `fi` assi (thus) · `he` Berveria (Barbary) · `lo` carta (letter) · `Ta` *christiano* (Christian) · `pe` como (like, as) · `xo` copia (copy) · `se` correo (courier) · `gi` cosa (thing) · `si` cosa (thing) · `va` dicha (the said (f.)) · `vu` *dinero* (money) · `Zo` *effecto* (effect, outcome) |
+| Three letters | `flo` estado (state) · `glu` fin (end) · `bri` Francia (France) · `bru` fuerça (force) · `cro` galera (galley) · `dri` gente (people) · `fre` governador (governor) · `gro` *hasta* (until) · `pru` hombre (man) · `dru` particular (private person) (?) |
+| Only in Guzmán de Silva | 31 libertad (liberty) · 36 luego (then) · 73 officio (office) · `ca` alla (over there) · `ce` alli (there) · `Ra` Constantinopla (Constantinople) · `su` christiandad (Christendom) · `Za` duque (duke) · `zu` embaxador (ambassador) · `Bla` emperador (emperor) · 109 republica (republic) |
 
 `53:` has two dots above. `gi` and `si` look like the same sign, written by two hands. The (?) at `dru` is there because the text of the time says “particulares”, while alphabetical order would call for something like “ginoveses” (Genoese).
 
-**How certain it is.** Of the 460 signs in Zúñiga's letter, 377 (82%) have a value that was already in the key closed before reading it; 77 were deduced afterwards, 62 of them because they are the other form of a, e, o; and 6 are unread. That measures the key, not the mistakes made when looking at each sign.
+**How certain it is.** Of the 460 signs in Zúñiga's letter, 377 (82%) have a value that was already in the key closed before reading it; 50 have one from the texts of the time looked at afterwards; and 33 are deduced: 25 because they are the other form of a and o, and eight more, seven of them words. That measures the key, not the mistakes made when looking at each sign.
 
 <!-- /clave -->
 
 ## Recent changes and conclusions
 
 *The latest is at the top. Earlier sections are kept below, as they were written.*
+
+---
+
+### The six missing signs · 26 December 2026
+
+![Above, a line of Zúñiga's letter with the value of each sign: christianos, pareceme amigo de su negocio y del dinero. In the middle, a line by Guzmán de Silva: dexando los negocios. Below, the margin of that letter, with the same words](docs/img/negocio.jpg)
+
+*Above, f. 324r, line 14: "…Christians. He seems to me fond of his own business and of money". In the middle, Guzmán de Silva's letter, f. 566v: "dexando los negocios" (leaving the business), crossed out on the paper. Below, its margin, cut off at the top: "[de]xando los negocios". The sign for "negocio" is the same. Photos: Biblioteca Nacional de España, Mss/783, CC BY 4.0; cropped and enlarged, with the values added.*
+
+**In one sentence:** three other letters in the same volume use the same key, and with them no sign is left without a value.
+
+- **The letters** are from Guzmán de Silva to Don John of Austria, of 1573 (ff. 497, 504 and 566), and carry the decipherment of the time in the margin.
+- **One of the six is confirmed:** `65`, "negocio" (business).
+- **Three are very probable:** `Zo` "effecto" (outcome), `Ta` "christiano" (Christian) and `30` "Levante" (the Levant). **Two are probable:** `ci` "amigo" (friend, fond) and `vu` "dinero" (money). They are the words that the alphabetical order of the key and the sentence call for.
+- **Two signs had been copied wrongly:** `Po` is `Zo` and `Ia` is `Ta`. The first transcription is kept.
+- **The margin confirms** what had been deduced: "Vuestra Excelencia", "turco", "hombre", "pero", "cosa" and 5 as e.
+
+**What cannot be claimed.** This is editing, not a test: the margins were seen first. Only scattered passages of those letters have been read. The sign for "amigo" looks like the one Guzmán uses for "cri", which makes no sense here.
 
 ---
 
@@ -175,7 +193,7 @@ The score in test 2 measures how closely the sequences of letters resemble the S
 ## What comes next
 
 1. Review of the reading by an expert in palaeography or in the period.
-2. A look at Guzmán de Silva's letters of 1573 in the same volume (ff. 497, 504 and 566). They have the solution in the margin and could settle the six signs.
+2. A full transcription of Guzmán de Silva's letters of 1573 (ff. 497, 504 and 566), in case they confirm or correct the seven deduced words.
 3. J. M. Floristán's articles on Barelli (1994 and 1998) and volumes 97 and 102 of the *Colección de documentos inéditos*, in case they quote the letter.
 4. A second, independent transcription, preferably human.
 
@@ -194,12 +212,13 @@ The score in test 2 measures how closely the sequences of letters resemble the S
 | [`lectura_carta_roma_1573.en.md`](lectura_carta_roma_1573.en.md) | **Reading** as continuous text, with doubts and notes |
 | [`lectura_carta_roma_1573.md`](lectura_carta_roma_1573.md) | The same reading, in Spanish, with a modern Spanish version |
 | [`informe_carta_roma_1573.md`](informe_carta_roma_1573.md) | Work log: tests and decisions (in Spanish) |
-| [`resultados/edicion_zuniga.txt`](resultados/edicion_zuniga.txt) | The edition, line by line |
-| [`resultados/transcripcion_v1_zuniga.txt`](resultados/transcripcion_v1_zuniga.txt) | The signs of Zúñiga's letter |
+| [`resultados/edicion_zuniga_v2.txt`](resultados/edicion_zuniga_v2.txt) | The edition, line by line ([first version](resultados/edicion_zuniga.txt)) |
+| [`resultados/transcripcion_v2_zuniga.txt`](resultados/transcripcion_v2_zuniga.txt) | The signs of Zúñiga's letter ([first version](resultados/transcripcion_v1_zuniga.txt)) |
+| [`resultados/anclas_guzman.txt`](resultados/anclas_guzman.txt) | Passages by Guzmán de Silva with their margin of the time |
 | [`resultados/transcripcion_v2_padilla.txt`](resultados/transcripcion_v2_padilla.txt) | The signs of Padilla's letter |
 | [`resultados/f562_transcripcion_epoca_estudio.txt`](resultados/f562_transcripcion_epoca_estudio.txt), [`reserva`](resultados/f562_transcripcion_epoca_reserva.txt) | Transcription of the clear text of the time |
 | [`analisis/tabla_roma_1573.py`](analisis/tabla_roma_1573.py) | The closed key used in the tests |
-| [`analisis/tabla_roma_1573_v2.py`](analisis/tabla_roma_1573_v2.py) | What was added afterwards |
+| [`analisis/tabla_roma_1573_v3.py`](analisis/tabla_roma_1573_v3.py) | What was added afterwards (on top of [v2](analisis/tabla_roma_1573_v2.py)) |
 | [`datos/PROCEDENCIA.md`](datos/PROCEDENCIA.md) | Origin of the photos: URL, date, licence and SHA-256 |
 
 ## How to reproduce it
@@ -212,13 +231,14 @@ python3 -I analisis/prueba_reserva.py . comprobar
 python3 -I analisis/prueba_zuniga.py .
 python3 -I analisis/leer.py . zuniga
 python3 -I analisis/cotejar.py .
+python3 -I analisis/orden_alfabetico.py .
 ```
 
-The first command compares hashes; the second and third repeat the tests and write their results again (the third needs *Don Quixote*); the fourth gives the letter syllable by syllable with the closed key; the fifth checks the edition against the extended key. The transcription was made by a model looking at the images, so a script cannot repeat it.
+The first command compares hashes; the second and third repeat the tests and write their results again (the third needs *Don Quixote*); the fourth gives the letter syllable by syllable with the closed key; the fifth checks the edition against the extended key; the sixth checks the alphabetical order of the words and reads them next to Guzmán de Silva's margin. The transcription was made by a model looking at the images, so a script cannot repeat it.
 
 ## Credits
 
-- Photographs: Biblioteca Nacional de España, *Documentos relativos a don Juan de Austria*, Mss/783, images 276 and 491 to 494 ([record](https://bnedigital.bne.es/bd/es/card?id=96dbbaf0-f5b9-43f1-aaf8-6f1d35c6fdc2)), CC BY 4.0.
+- Photographs: Biblioteca Nacional de España, *Documentos relativos a don Juan de Austria*, Mss/783, images 276, 435, 436, 442, 443, 491 to 494, 497 and 498 ([record](https://bnedigital.bne.es/bd/es/card?id=96dbbaf0-f5b9-43f1-aaf8-6f1d35c6fdc2)), CC BY 4.0.
 - The clear text on f. 562, from which the key comes, is in a hand of the time.
 - The hint that the letter was undeciphered comes from Cyphersolver ([entry 11982](https://cyphersolver.com/solve/11982.html)).
 - On Barelli and Acida: G. De Caro, ["Barelli, Giovanni"](https://www.treccani.it/enciclopedia/giovanni-barelli_(Dizionario-Biografico)/), *Dizionario Biografico degli Italiani*, 6, 1964; E. Sola, ["El caballero de Malta Juan Barelli"](https://www.archivodelafrontera.com/archivos/el-caballero-de-malta-juan-barelli-y-sus-propuestas-para-la-conquista-de-grecia-en-1574/), Archivo de la Frontera, 2014.
