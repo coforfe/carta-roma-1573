@@ -8,7 +8,7 @@ R=Path(sys.argv[1]).resolve(); sys.path.insert(0,str(R/'analisis'))
 from tabla_roma_1573 import valor
 from prueba_reserva import norma,signos,lee
 SEED=20310002
-Q=norma((R.parent/'CartaGandia1575/datos/referencia/pg2000_es_quijote.txt').read_text(encoding='utf8'))
+Q=norma((R/'datos/referencia/pg2000_es_quijote.txt').read_text(encoding='utf8'))
 c4=Counter(Q[i:i+4] for i in range(len(Q)-3)); c3=Counter(Q[i:i+3] for i in range(len(Q)-3))
 def ver(t): return sum(math.log((c4[t[i:i+4]]+.1)/(c3[t[i:i+3]]+2.6)) for i in range(len(t)-3))/(len(t)-3)
 P=signos('transcripcion_v2_padilla.txt'); Z=signos('transcripcion_v1_zuniga.txt'); r={}

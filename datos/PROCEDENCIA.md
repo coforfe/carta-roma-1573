@@ -20,3 +20,8 @@ Descargas del 2026-12-26, con permiso de la persona usuaria para estos cinco arc
 
 **Comprobado:** cada PDF tiene una página; la fotografía se ha extraído sin cambios en `derivados/imgN.jpeg`; no hay repetidos; el contenido se ha mirado a tamaño pequeño.
 **Inferido:** los folios de la izquierda, por la foliación de los rectos.
+
+## Texto de comparación
+
+- `datos/referencia/pg2000_es_quijote.txt`: Cervantes, *Don Quijote*, Project Gutenberg (https://www.gutenberg.org/cache/epub/2000/pg2000.txt). Copiado del proyecto de Gandía el 2026-12-26, sin descarga nueva. Solo se usa para medir si un texto suena a castellano.
+  SHA-256: `8a3738c61aa507f2319fad526a886c2de74c17c7ba1d64726c53d3591fa62321`.

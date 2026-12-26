@@ -40,7 +40,7 @@ D(e) V(uestra) Ex(celenci)a mayor servidor que sus ser(enissi)mas manos besa, Do
 
 ## In English
 
-Most Serene Lord: Fray Juan Vareli had been here for eight days when I received Your Excellency's letter in cipher, in which you order me to notice whether his way of speaking shows that what he promises can be believed.
+Most Serene Lord: For eight days Fray Juan Vareli had been here when I received Your Excellency's letter in cipher, in which you order me to notice whether his way of speaking shows that what he promises can be believed.
 
 The report that Your Excellency mentions in that letter did not come with it. I have observed this knight attentively, and he knows so well how to say what he wants that, if one goes by his account, one cannot help having
 great hope of a good […].
@@ -52,6 +52,8 @@ It seems to me […] of his […] and of the […]. And one Francisco Acida, who
 order that he be asked what he knows. Until I see otherwise, I shall always believe that Fray Juan Vareli is acting as he should; but, to do what Your Excellency orders, I have wished to say all that I have been able to learn.
 
 May Our Lord keep Your Excellency's most serene person and increase your estate, as I desire. From Rome, 9 March 1573.
+
+Your Excellency's greatest servant, who kisses your most serene hands, Don Juan de Zúñiga.
 
 ## Doubts
 
