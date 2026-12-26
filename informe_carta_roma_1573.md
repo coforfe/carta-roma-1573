@@ -4,7 +4,7 @@ Estado a 2026-12-26: **leída**, salvo seis signos. Sin publicar.
 
 ## En pocas líneas
 
-- La carta es para un «Serenísimo Señor» al que llama «Vuestra Excelencia»: don Juan de Austria (inferido).
+- La carta es para un «Serenísimo Señor» al que llama «Vuestra Excelencia»: don Juan de Austria. Zúñiga le habla igual en otra carta del mismo tomo.
 - La clave sale de otra carta del mismo volumen, la de Sancho de Padilla (Génova, 7-11-1573, ff. 560-561), que conserva su texto en claro de la época (f. 562).
 - **Comprobado:** la clave, cerrada antes, lee la parte de Padilla que se había apartado, y también la carta de Zúñiga. Es la misma tabla.
 
@@ -39,8 +39,11 @@ Estado a 2026-12-26: **leída**, salvo seis signos. Sin publicar.
 
 - **Inferido** por sentido y orden alfabético: 2 a, 5 e, 15 o; 183 «Vuestra Excelencia», 161 «turco», 103 «quanto», 83 «pero», gro «hasta», pru «hombre», si «cosa».
 - **Sin leer:** Po, Ia, ci, 65, vu y 30, una vez cada uno. Solo se sabe entre qué palabras caen.
-- **Fecha:** «a IX de março 1573», el día inferido. **Nombres:** «Juan Vareli» y «Francisco Acida», tal como los da la cifra; NO VERIFICADO quiénes son.
+- **Fecha:** «a IX de março 1573»; coincide con el 9 de marzo que da la ficha 11982 de Cyphersolver.
+- **Nombres:** «Juan Vareli» y «Francisco Acida». Leídos solo con la clave (commit 18c9811) y buscados después: el *Dizionario Biografico degli Italiani* tiene a Giovanni Barelli, «Bareli, Vareli», caballero de San Juan, y a
+  Giovanni Acida, sacerdote de Rodas, enfrentados desde 1570. Que sea el mismo Barelli es inferido, muy probable.
 - En Padilla, el signo dru corresponde a «particulares» en el texto en claro; por orden alfabético encajaría mejor «ginoveses» (inferido).
-- **NO VERIFICADO:** que no exista una lectura anterior. No hemos encontrado ninguna en lo mirado hasta ahora; falta una búsqueda propia de esta carta.
+- **Lecturas anteriores:** ninguna encontrada (búsqueda del 2026-12-26). Rosell (1853) imprime cartas de este tomo de los ff. 318 y 360, no esta; en la primera, Zúñiga llama a don Juan «Serenísimo Señor» y «V. E.», como aquí.
+  Sin consultar: los artículos de J. M. Floristán (1994, 1998) y los tomos 97 y 102 de la *Colección de documentos inéditos*.
 
-Edición línea a línea: `resultados/edicion_zuniga.txt`; cotejo con la tabla: `analisis/cotejar.py`.
+Lectura comentada: [español](lectura_carta_roma_1573.md) e [inglés](lectura_carta_roma_1573.en.md). Edición línea a línea: `resultados/edicion_zuniga.txt`; cotejo con la tabla: `analisis/cotejar.py`.
