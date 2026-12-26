@@ -1,6 +1,6 @@
 # Carta de don Juan de Zúñiga, Roma, marzo de 1573 (BNE, Mss/783, f. 324r)
 
-Estado a 2026-12-26: **leída** entera; siete palabras son deducidas. Publicada en https://github.com/coforfe/carta-roma-1573.
+Estado a 2026-12-26: **leída** entera; seis palabras son deducidas. Publicada en https://github.com/coforfe/carta-roma-1573.
 
 ## En pocas líneas
 
@@ -15,7 +15,7 @@ Estado a 2026-12-26: **leída** entera; siete palabras son deducidas. Publicada 
 - Letra con marca, grupos con r o l: b br, c cr, d dr, f fr, p pr, t tr; B bl, P pl.
 - Vocales sueltas: a 2 o 3, e 5 o 6, o 15 o 16, u 22. Padilla usa siempre 3, 6, 16; Zúñiga, 2, 5, 15.
 - Palabras enteras: sílabas (Da «aquí», lo «carta», dri «gente»), números de dos cifras (43 «más», 53 «mucho») y de tres con ángulo encima (102 «quando», 148 «su magestad»). Cada serie va por orden alfabético.
-- Una cruz encima anula el signo. Tabla completa: `analisis/tabla_roma_1573.py` (sellada) y `analisis/tabla_roma_1573_v3.py` (ampliada).
+- Una cruz encima anula el signo. Tabla completa: `analisis/tabla_roma_1573.py` (sellada) y `analisis/tabla_roma_1573_v4.py` (ampliada).
 
 ## Pruebas
 
@@ -65,11 +65,11 @@ Transcritas las tres (ff. 497, 504 y 566): 113 renglones de cifra y su margen. A
 - **El orden alfabético se sostiene mejor.** Ninguna excepción entre las 25 palabras de dos letras ni entre las 14 de dos cifras. En las demás hay cuatro: `dru`, 114-117, 128-132 y 147-148. «Hasta» queda ahora entre «guerra» y «hermano» (`analisis/orden_alfabetico_v2.py`).
 - **Corrección de lo publicado:** `Za` no es «duque», sino «duque de Ferrara» (f. 504v: la cifra dice «tio del `Za`» y el margen, «tio del Duque de Ferrara»). «Duque» es `ya`. No afecta a la lectura de la carta de Zúñiga.
 - **Límite:** es edición, no prueba ciega; el margen se tenía a la vista. Un solo lector. `yi` (un duque), `quo` y `108` quedan sin valor completo, porque el margen está cortado.
-- **Pendiente:** llevarlo a la lectura y a la página (solo con permiso). La publicada usa la tabla v3.
+- **Llevado a la lectura y a la página** el mismo día, con permiso: tabla v4 y `resultados/edicion_zuniga_v3.txt`.
 
 ## Lo que es inferido o falta
 
-- **Inferido** por sentido y orden alfabético: 2 a, 15 o; P «pl»; 103 «quanto», gro «hasta», Zo «effecto», Ta «christiano», 30 «Levante», ci «amigo», vu «dinero».
+- **Inferido** por sentido y orden alfabético: P «pl»; 103 «quanto», gro «hasta», Zo «effecto», Ta «christiano», 30 «Levante», ci «amigo».
 - **Sin leer:** ningún signo.
 - **Ortografía:** La cifra de esta carta no marca ñ, ç ni letras dobles: las hemos puesto nosotros en nueve palabras (ella, esperança, heziessen, engañar, quisiesse, passo, viesse y las dos veces que sale cavallero). Corregido el 2026-12-26: antes decíamos solo que era la del papel.
 - **Fecha:** «a IX de março 1573»; coincide con el 9 de marzo que da la ficha 11982 de Cyphersolver.
@@ -79,4 +79,4 @@ Transcritas las tres (ff. 497, 504 y 566): 113 renglones de cifra y su margen. A
 - **Lecturas anteriores:** ninguna encontrada (búsqueda del 2026-12-26). Rosell (1853) imprime cartas de este tomo de los ff. 318 y 360, no esta; en la primera, Zúñiga llama a don Juan «Serenísimo Señor» y «V. E.», como aquí.
   Sin consultar: los artículos de J. M. Floristán (1994, 1998) y los tomos 97 y 102 de la *Colección de documentos inéditos*.
 
-Lectura comentada: [español](lectura_carta_roma_1573.md) e [inglés](lectura_carta_roma_1573.en.md). Edición línea a línea: `resultados/edicion_zuniga_v2.txt`; cotejo con la tabla: `analisis/cotejar.py`.
+Lectura comentada: [español](lectura_carta_roma_1573.md) e [inglés](lectura_carta_roma_1573.en.md). Edición línea a línea: `resultados/edicion_zuniga_v3.txt`; cotejo con la tabla: `analisis/cotejar.py`.

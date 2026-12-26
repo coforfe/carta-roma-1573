@@ -1,6 +1,6 @@
 # Don Juan de Zúñiga a don Juan de Austria, Roma, 9 de marzo de 1573: lectura
 
-Biblioteca Nacional de España, Mss/783, f. 324r. Lectura del 2026-12-26, con la clave sacada de otra carta del mismo tomo. Segunda versión: ya no queda ningún signo sin valor, aunque siete palabras son deducidas. Falta que la revise una persona experta. [In English](lectura_carta_roma_1573.en.md).
+Biblioteca Nacional de España, Mss/783, f. 324r. Lectura del 2026-12-26, con la clave sacada de otra carta del mismo tomo. Tercera versión: no queda ningún signo sin valor, aunque seis palabras son deducidas. Falta que la revise una persona experta. [In English](lectura_carta_roma_1573.en.md).
 
 ## En pocas palabras
 
@@ -26,7 +26,7 @@ mucha esperança de buen *effecto* (a).
 Ha ablado algunas vezes a estos *turco*s, y para traerlos a que heziessen el rescate que han ofrecido, ha sido menester usar de mucho artificio y saberlos muy bien engañar; y en esto se ha mostrado *hombre* tan
 astuto que se puede creer que sabria, *quando* quisiesse, usar de la mesma arte con los *christiano*s (a).
 
-Pareceme *amigo* (b) de su *negocio* y del *dinero* (b), y un Francisco Acida, que dize que es agente de *Vuestra Excelencia* en *Levante* (a), que passo por *aqui* el sabado, me ha puesto algunas sospechas deste cavallero.
+Pareceme *amigo* (b) de su *negocio* y del *dinero*, y un Francisco Acida, que dize que es agente de *Vuestra Excelencia* en *Levante* (a), que passo por *aqui* el sabado, me ha puesto algunas sospechas deste cavallero.
 *Vuestra Excelencia* podra mandar ynfor(mar) (d) del de lo que sabe; y *hasta* (c) que yo viesse otra *cosa*, sienpre creere que fray Juan Vareli trata *como* deve; *pero*, por cumplir lo que
 *Vuestra Excelencia* me manda, he querido dezir *quanto* (c) he podido entender.
 
@@ -55,16 +55,18 @@ que se informen por él de lo que sabe. Hasta que yo vea otra cosa, creeré siem
 
 | Nota | Pasaje | Qué hay en el papel | Seguridad |
 |:---:|:---|:---|:---:|
-| a | effecto, christiano, Levante | signos de palabra que solo salen aquí. Por orden alfabético caen entre «duque» y «embaxador», justo después de «christiandad» y justo antes de «libertad» | inferido, muy probable |
-| b | amigo, dinero | lo mismo, entre «alli» y «año» y entre «dicha» y «duque»; caben otras palabras | inferido, probable |
-| c | hasta, quanto | signos que ningún texto de la época aclara; encajan por el sentido, y «quanto» también por el orden | inferido, probable |
+| a | effecto, christiano, Levante | signos de palabra que solo salen aquí. Por orden alfabético caen entre «duque de Ferrara» y «embaxador», justo después de «christiandad» y justo antes de «libertad» | inferido, muy probable |
+| b | amigo | lo mismo, entre «alli» y «año»; caben otras palabras | inferido, probable |
+| c | hasta, quanto | encajan por el sentido y por el orden: «hasta» cae entre «guerra» y «hermano», y «quanto», justo después de «quando» | inferido: «hasta», muy probable; «quanto», probable |
 | d | ynfor(mar) del | el papel pone «ynfor del»; parece un salto de quien cifró | inferido |
 | e | tam bien | puede ser «tan bien» o «también»; preferimos «tan bien» por el «que» que sigue | inferido, probable |
 
-Además, las vocales a, e, o se escriben aquí con otros números (2, 5, 15) que en la carta de la clave (3, 6, 16). El margen de Guzmán de Silva confirma el 5; el 2 y el 15 son inferidos. Salen 62 veces entre los tres y siempre encajan.
+Además, las vocales a, e, o se escriben aquí con otros números (2, 5, 15) que en la carta de la clave (3, 6, 16). El margen de Guzmán de Silva confirma los tres. Aquí salen 62 veces.
 
 Los signos que faltaban se han aclarado con tres cartas de Guzmán de Silva a don Juan de Austria, de 1573 y del mismo tomo (ff. 497, 504 y 566). Usan la misma clave y llevan al margen el descifrado de la época. Ese margen da «negocio» y
-confirma «Vuestra Excelencia», «turco», «hombre», «pero» y «cosa». Las demás palabras de las notas a, b y c no salen en los pasajes mirados. El signo de «amigo» se parece además al que Guzmán usa para «cri», que aquí no da sentido.
+«dinero», y confirma «Vuestra Excelencia», «turco», «hombre», «pero» y «cosa». «Dinero» se apoya en un solo pasaje: la cifra dice «sacarle mas [signo]s y presentes» y el margen, «sacarle m[…]neros y presentes».
+
+Las palabras de las notas a, b y c no están confirmadas. De ellas, solo «quanto» sale en esas cartas, y el margen está cortado ahí. El signo de «amigo» se parece además al que Guzmán usa para «cri», que aquí no da sentido.
 
 ## Qué confirma la lectura
 
@@ -89,7 +91,7 @@ Que «fray Juan Vareli» sea Barelli es inferido, muy probable. Que Francisco fu
 ## De dónde sale la clave
 
 De la carta que Sancho de Padilla escribió desde Génova el 7 de noviembre de 1573, en el mismo tomo (ff. 560-561), que conserva su texto en claro de la época (f. 562). Las cartas de Guzmán de Silva la completan. El sistema y las pruebas, en el [informe](informe_carta_roma_1573.md).
-La edición línea a línea está en [`resultados/edicion_zuniga_v2.txt`](resultados/edicion_zuniga_v2.txt), y `python3 -I analisis/cotejar.py .` comprueba que coincide letra a letra con lo que da la tabla.
+La edición línea a línea está en [`resultados/edicion_zuniga_v3.txt`](resultados/edicion_zuniga_v3.txt), y `python3 -I analisis/cotejar.py .` comprueba que coincide letra a letra con lo que da la tabla.
 
 Imágenes: Biblioteca Nacional de España, Mss/783, CC BY 4.0. Bibliografía: C. Rosell, [*Historia del combate naval de Lepanto*](https://archive.org/details/historiadelcomba00roseuoft), 1853;
 G. De Caro, [«Barelli, Giovanni»](https://www.treccani.it/enciclopedia/giovanni-barelli_(Dizionario-Biografico)/), *Dizionario Biografico degli Italiani*, 6, 1964;

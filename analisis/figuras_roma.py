@@ -25,3 +25,7 @@ a=z.crop((0,90,1470,2230)); d=ImageDraw.Draw(a); d.rectangle((560,585,1340,660),
 g=pagina(498); m=g.crop((1310,42,1594,100)); m=m.resize((1420,290),Image.LANCZOS)
 junta('negocio.jpg',linea(z,(120,1532,920,1602),[(120+x/2,t) for x,t in [(150,'christiano'),(262,'s'),(425,'pa'),(565,'re'),(670,'ce'),(780,'me'),(885,'amigo'),(972,'de'),(1065,'su'),(1180,'negocio'),(1268,'y'),(1350,'de'),(1412,'l'),(1515,'dinero')]]),
       linea(g,(420,212,790,256),[(420+x/4,t) for x,t in [(100,'de'),(290,'xa'),(440,'n'),(615,'do'),(840,'lo'),(1035,'s'),(1230,'negocio'),(1385,'s')]],4),m)
+# «dinero»: Zúñiga, línea 14; Guzmán, f. 566v, línea 3, y los dos trozos de su margen
+m1=g.crop((1475,72,1592,122)).resize((585,250),Image.LANCZOS); m2=g.crop((190,112,560,160)).resize((1110,144),Image.LANCZOS)
+junta('dinero.jpg',linea(z,(640,1532,925,1602),[(652,'su'),(710,'negocio'),(754,'y'),(795,'de'),(826,'l'),(878,'dinero')]),
+      linea(g,(825,272,1500,332),[(843,'de'),(893,'sa'),(952,'ca'),(990,'r'),(1036,'le'),(1100,'mas'),(1154,'dinero'),(1204,'s'),(1243,'y'),(1270,'pre'),(1315,'se'),(1370,'n'),(1425,'te'),(1475,'s')]),m1,m2)

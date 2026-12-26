@@ -2,13 +2,13 @@
 
 [English](README.md) · **Español**
 
-> **Estado: la clave está encontrada y la carta se lee entera, con siete palabras deducidas.** La clave se sacó de otra carta del mismo tomo, que conserva su texto en claro de la época, y se comprobó en un trozo guardado aparte. Falta que la revise una persona experta. [Aquí está la lectura](lectura_carta_roma_1573.md).
+> **Estado: la clave está encontrada y la carta se lee entera, con seis palabras deducidas.** La clave se sacó de otra carta del mismo tomo, que conserva su texto en claro de la época, y se comprobó en un trozo guardado aparte. Falta que la revise una persona experta. [Aquí está la lectura](lectura_carta_roma_1573.md).
 
 **Ir a:** [Qué dice](#qué-dice-la-carta-en-español-y-en-inglés) · [La clave y el sistema](#la-clave-y-el-sistema-de-cifrado) · [Cambios recientes](#cambios-recientes-y-conclusiones) · [Pruebas](#todas-las-pruebas-en-orden) · [Lo siguiente](#lo-siguiente) · [Límites](#límites) · [Cómo reproducirlo](#cómo-reproducirlo)
 
 ## Resumen ejecutivo
 
-*Última actualización: 26 de diciembre de 2026, tras la segunda versión de la lectura.*
+*Última actualización: 26 de diciembre de 2026, tras transcribir enteras las cartas de Guzmán de Silva.*
 
 El 9 de marzo de 1573 don Juan de Zúñiga, embajador de Felipe II en Roma, escribió a don Juan de Austria una carta casi toda en cifra. Se conserva en la Biblioteca Nacional de España (Mss/783, f. 324r). Hemos buscado lecturas anteriores y no hemos encontrado ninguna, sin agotar la búsqueda; no se ha mirado en archivos.
 
@@ -28,8 +28,8 @@ Este es un estudio histórico y lingüístico. «Cifra», «clave» y «descifra
 
 ### Lo que no sabemos
 
-- **Si son exactas siete palabras** que ningún texto de la época nos da. «Effecto», «christiano» y «Levante» son muy probables; «amigo», «dinero», «hasta» y «quanto», probables. Salen del orden alfabético de la clave y del sentido.
-- **Otros tres valores deducidos:** la otra forma de a y de o, y el grupo «pl».
+- **Si son exactas seis palabras** que ningún texto de la época nos confirma. «Effecto», «christiano», «Levante» y «hasta» son muy probables; «amigo» y «quanto», probables. Salen del orden alfabético de la clave y del sentido.
+- **Otro valor deducido:** el grupo «pl», que sale una vez.
 - **Si fray Juan Vareli es ese Barelli.** Es muy probable, pero inferido. El parentesco entre los dos Acida es una conjetura.
 - **Cuánto falla la transcripción.** La hizo y la repasó el mismo lector, un modelo de Claude.
 
@@ -122,27 +122,45 @@ Con las dudas, la versión en castellano de hoy y las notas sobre los nombres: [
 | **pr** | · | `p+` | · | `pb` | · | · |
 | **tr** | `ts` | `t+` | · | · | · | · |
 
-**4. Vocales sueltas.** Hay dos números para a, e, o. Padilla usa siempre el primero y Zúñiga siempre el segundo. El margen de Guzmán de Silva confirma el `5`; el `2` y el `15` son inferidos: `3` *`2`* = a · `6` `5` = e · `16` *`15`* = o · `22` = u. La y es `g`; una `L` suelta vale a en Padilla.
+**4. Vocales sueltas.** Hay dos números para a, e, o. Padilla usa siempre el primero y Zúñiga siempre el segundo. El margen de Guzmán de Silva confirma los tres segundos: `3` `2` = a · `6` `5` = e · `16` `15` = o · `22` = u. La y es `g`; una `L` suelta vale a en Padilla.
 
-**5. Palabras con signo propio.** Las numeradas van por orden alfabético. En cursiva, lo deducido por el sentido y por ese orden; lo demás lo dan los textos de la época. Las de dos letras también siguen ese orden, según la consonante y la vocal del signo.
+**5. Palabras con signo propio.** Van por orden alfabético: las numeradas, por su número, y las de dos letras, por la consonante y la vocal del signo. Entre las que confirman los textos de la época no hay excepciones en las de dos letras ni en las de dos cifras; en las demás hay cuatro. En cursiva, lo deducido por el sentido y por ese orden; lo demás lo dan los textos de la época.
 
 | Serie | Signo y palabra |
 |:---:|:---|
 | Número con ángulo encima | 102 quando · 103 *quanto* · 135 servicio · 148 su magestad · 161 turco · 182 vuestra alteza · 183 vuestra excelencia |
 | Número de dos cifras | 30 *Levante* · 43 mas · 53 mucho · 53: mucha · 65 negocio · 72 occasion · 81 parte · 83 pero · 90 porque |
-| Dos letras | `bi` agora · `ci` *amigo* · `cu` antes · `co` año · `Da` aqui · `fi` assi · `he` Berveria · `lo` carta · `Ta` *christiano* · `pe` como · `xo` copia · `se` correo · `gi` cosa · `si` cosa · `va` dicha · `vu` *dinero* · `Zo` *effecto* |
+| Dos letras | `bi` agora · `ci` *amigo* · `cu` antes · `co` año · `Da` aqui · `fi` assi · `he` Berveria · `lo` carta · `Ta` *christiano* · `pe` como · `xo` copia · `se` correo · `gi` cosa · `si` cosa · `va` dicha · `vu` dinero · `Zo` *effecto* |
 | Tres letras | `flo` estado · `glu` fin · `bri` Francia · `bru` fuerça · `cro` galera · `dri` gente · `fre` governador · `gro` *hasta* · `pru` hombre · `dru` particular (?) |
-| Solo en Guzmán de Silva | 31 libertad · 36 luego · 73 officio · `ca` alla · `ce` alli · `Ra` Constantinopla · `su` christiandad · `Za` duque · `zu` embaxador · `Bla` emperador · 109 republica |
+| Solo en Guzmán de Silva: números | 31 libertad · 36 luego · 47 -mente · 73 officio · 76 orden · 82 paz · 86 *Polonia* · 99 qual · 200 *dozientos* · 109 republica · 112 resolucion · 113 rey · 114 reyna · 117 rey de Francia · 119 Roma · 126 secreto · 128 siempre · 132 señores · 147 su santidad · 153 tiempo · 167 verdad |
+| Solo en Guzmán de Silva: letras | `ca` alla · `ce` alli · `du` armada · `fü` avisa(r) · `fu` aun · `mo` católico · `Na` cavallos · `su` christiandad · `Pa` consejo · `Ra` Constantinopla · `ya` duque · `Za` duque de Ferrara · `zu` embaxador · `Bla` emperador · `bre` francés · `fro` grande · `gre` guerra · `Prä` hermana · `Pra` hermano · `pri` hombre · `tru` Inglaterra |
 
 `53:` lleva dos puntos encima. `gi` y `si` parecen el mismo signo, escrito por dos manos. El (?) de `dru` es porque el texto de la época dice «particulares», pero el orden alfabético pediría algo como «ginoveses».
 
-**Cuánta seguridad hay.** De los 460 signos de la carta de Zúñiga, 377 (82 %) tienen un valor que ya estaba en la clave cerrada antes de leerla; 50 lo tienen por los textos de la época mirados después; y 33 son deducidos: 25 por ser la otra forma de a y o, y ocho más, siete de ellos palabras. Eso mide la clave, no los errores al mirar cada signo.
+**Cuánta seguridad hay.** De los 460 signos de la carta de Zúñiga, 377 (82 %) tienen un valor que ya estaba en la clave cerrada antes de leerla; 76 lo tienen por los textos de la época mirados después; y 7 son deducidos, seis de ellos palabras. Eso mide la clave, no los errores al mirar cada signo.
 
 <!-- /clave -->
 
 ## Cambios recientes y conclusiones
 
 *Lo último, arriba. Los apartados anteriores se conservan debajo, tal como se escribieron.*
+
+---
+
+### Las cartas de Guzmán de Silva, enteras · 26 de diciembre de 2026
+
+![Arriba, el final de un renglón de la carta de Zúñiga: su negocio y del dinero. Debajo, un renglón tachado de Guzmán de Silva: de sacarle mas dineros y presentes. Más abajo, dos trozos del margen: de sacarle m, neros y presentes](docs/img/dinero.jpg)
+
+*Arriba, f. 324r, línea 14: «su negocio y del dinero». Debajo, carta de Guzmán de Silva, f. 566v: «de sacarle mas dineros y presentes», y dos trozos de su margen: «de sacarle m[…]» y «[…]neros y presentes». Fotos: Biblioteca Nacional de España, Mss/783, CC BY 4.0; recortadas, ampliadas y con los valores añadidos.*
+
+**En una frase:** transcritas enteras, las tres cartas confirman la clave y «dinero», y corrigen un signo de la tabla.
+
+- **La clave es la misma.** Al leer los 113 renglones de cifra con la clave ampliada sale el 91 % de las letras del margen de la época. Con la clave cerrada, sin añadir nada, sale el 69 %; con la mejor de 200 claves barajadas, el 12 %.
+- **Quedan confirmados** `vu` «dinero», el 2 como a y el 15 como o. «Dinero» se apoya en un solo pasaje, con el signo retocado y tachado.
+- **Siguen siendo deducidas seis palabras:** «effecto», «christiano», «Levante», «amigo», «hasta» y «quanto». «Hasta» gana apoyo: cae entre «guerra» y «hermano».
+- **Corrección.** La tabla decía que `Za` es «duque». Es «duque de Ferrara»; «duque» es `ya`. Ese signo no sale en la carta de Zúñiga y su lectura no cambia.
+
+**Lo que no se puede afirmar.** Es un cotejo, no una prueba a ciegas: el margen se tenía a la vista al transcribir. Quedan sin valor completo tres signos de esas cartas (`yi`, `quo` y 108), porque el margen está cortado.
 
 ---
 
@@ -193,7 +211,7 @@ La nota de la prueba 2 mide cuánto se parecen las secuencias de letras a las de
 ## Lo siguiente
 
 1. Que una persona experta en paleografía o en la época revise la lectura.
-2. Transcribir enteras las cartas de Guzmán de Silva de 1573 (ff. 497, 504 y 566), por si confirman o corrigen las siete palabras deducidas.
+2. Buscar en otras cartas con esta clave las seis palabras deducidas.
 3. Consultar los artículos de J. M. Floristán sobre Barelli (1994 y 1998) y los tomos 97 y 102 de la *Colección de documentos inéditos*, por si citan la carta.
 4. Una segunda transcripción independiente, a ser posible humana.
 
@@ -212,13 +230,14 @@ La nota de la prueba 2 mide cuánto se parecen las secuencias de letras a las de
 | [`lectura_carta_roma_1573.md`](lectura_carta_roma_1573.md) | **Lectura** seguida, en castellano de hoy, con dudas y notas |
 | [`lectura_carta_roma_1573.en.md`](lectura_carta_roma_1573.en.md) | La misma lectura, en inglés |
 | [`informe_carta_roma_1573.md`](informe_carta_roma_1573.md) | Registro de trabajo: pruebas y decisiones |
-| [`resultados/edicion_zuniga_v2.txt`](resultados/edicion_zuniga_v2.txt) | La edición, línea a línea ([primera versión](resultados/edicion_zuniga.txt)) |
+| [`resultados/edicion_zuniga_v3.txt`](resultados/edicion_zuniga_v3.txt) | La edición, línea a línea (antes: [primera](resultados/edicion_zuniga.txt) y [segunda](resultados/edicion_zuniga_v2.txt)) |
 | [`resultados/transcripcion_v2_zuniga.txt`](resultados/transcripcion_v2_zuniga.txt) | Los signos de la carta de Zúñiga ([primera versión](resultados/transcripcion_v1_zuniga.txt)) |
-| [`resultados/anclas_guzman.txt`](resultados/anclas_guzman.txt) | Pasajes de Guzmán de Silva con su margen de la época |
+| [`resultados/transcripcion_v1_guzman.txt`](resultados/transcripcion_v1_guzman.txt) | Los signos de las tres cartas de Guzmán de Silva |
+| [`resultados/margen_guzman.txt`](resultados/margen_guzman.txt) | El descifrado de la época que llevan al margen |
 | [`resultados/transcripcion_v2_padilla.txt`](resultados/transcripcion_v2_padilla.txt) | Los signos de la carta de Padilla |
 | [`resultados/f562_transcripcion_epoca_estudio.txt`](resultados/f562_transcripcion_epoca_estudio.txt), [`reserva`](resultados/f562_transcripcion_epoca_reserva.txt) | Transcripción del texto en claro de la época |
 | [`analisis/tabla_roma_1573.py`](analisis/tabla_roma_1573.py) | La clave cerrada con que se hicieron las pruebas |
-| [`analisis/tabla_roma_1573_v3.py`](analisis/tabla_roma_1573_v3.py) | Lo añadido después (sobre la [v2](analisis/tabla_roma_1573_v2.py)) |
+| [`analisis/tabla_roma_1573_v4.py`](analisis/tabla_roma_1573_v4.py) | Lo añadido después (sobre la [v2](analisis/tabla_roma_1573_v2.py) y la [v3](analisis/tabla_roma_1573_v3.py)) |
 | [`datos/PROCEDENCIA.md`](datos/PROCEDENCIA.md) | Origen de las fotos: URL, fecha, licencia y SHA-256 |
 
 ## Cómo reproducirlo
@@ -231,10 +250,11 @@ python3 -I analisis/prueba_reserva.py . comprobar
 python3 -I analisis/prueba_zuniga.py .
 python3 -I analisis/leer.py . zuniga
 python3 -I analisis/cotejar.py .
-python3 -I analisis/orden_alfabetico.py .
+python3 -I analisis/orden_alfabetico_v2.py .
+python3 -I analisis/cotejar_guzman.py .
 ```
 
-La primera orden compara huellas; la segunda y la tercera repiten las pruebas y vuelven a escribir su resultado (la tercera necesita el *Quijote*); la cuarta da la carta sílaba a sílaba con la clave cerrada; la quinta coteja la edición con la clave ampliada; la sexta comprueba el orden alfabético de las palabras y las lee junto al margen de Guzmán de Silva. La transcripción la hizo un modelo mirando las imágenes, así que no se repite con un script.
+La primera orden compara huellas; la segunda y la tercera repiten las pruebas y vuelven a escribir su resultado (la tercera necesita el *Quijote*); la cuarta da la carta sílaba a sílaba con la clave cerrada; la quinta coteja la edición con la clave ampliada; la sexta comprueba el orden alfabético de las palabras; la séptima coteja las cartas de Guzmán de Silva con su margen. La transcripción la hizo un modelo mirando las imágenes, así que no se repite con un script.
 
 ## Créditos
 

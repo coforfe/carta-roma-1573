@@ -1,10 +1,10 @@
 """Escribe en los dos README la tabla de la clave y el texto de la lectura, entre sus marcas <!-- … -->. Uso: python3 -I analisis/clave_en_readme.py .
-Los signos de las tablas salen de las transcripciones y sus valores de tabla_roma_1573_v3.py: no se corrigen a mano."""
+Los signos de las tablas salen de las transcripciones y sus valores de tabla_roma_1573_v4.py: no se corrigen a mano."""
 import sys,re,unicodedata
 from pathlib import Path
 from collections import Counter
 R=Path(sys.argv[1]).resolve(); sys.path.insert(0,str(R/'analisis'))
-import prueba_reserva as P, tabla_roma_1573_v3 as T, tabla_roma_1573 as S
+import prueba_reserva as P, tabla_roma_1573_v4 as T, tabla_roma_1573 as S
 A=Counter(s for _,ts in P.signos('transcripcion_v2_padilla.txt') for s in ts); Z=Counter(s for _,ts in P.signos('transcripcion_v2_zuniga.txt') for s in ts); N=A+Z
 PROPIOS=set(S.PALABRAS)|set(S.VOCALES)|set(T.COMPROBADO)|set(T.INFERIDO)|set(T.SIN_LEER)
 def celda(v): return ' '.join(f'`{s}`' for s in sorted((s for s in N if s not in PROPIOS and not s.endswith('*') and T.valor(s)==v),key=lambda s:(-N[s],s))) or '·'
@@ -15,22 +15,25 @@ def tabla(cons,cab):
         if any(x!='·' for x in f): o.append(f'| **{c}** | '+' | '.join(f)+' |')
     return '\n'.join(o)
 SIMPLE='b c ch d f g h j l m n p qu r s t v x y z'.split(); DOBLE='bl br cr dr fr pl pr tr'.split()
-EN={'amigo':'friend, fond','christiano':'Christian','dinero':'money','effecto':'effect, outcome','levante':'the Levant','negocio':'business',
+EN={'duquedeferrara':'Duke of Ferrara','frances':'Frenchman','consejo':'council','cavallos':'horse, cavalry','orden':'order','mente':'the ending -mente','paz':'peace','qual':'which','resolucion':'resolution','rey':'king','reyna':'queen','reydefrancia':'King of France','roma':'Rome',
+ 'secreto':'secret','siempre':'always','señores':'lords','susantidad':'His Holiness','tiempo':'time','verdad':'truth','hermano':'brother','hermana':'sister','inglaterra':'England','guerra':'war','grande':'great','armada':'fleet','aun':'even, still','avisa':'warns','catolico':'Catholic','polonia':'Poland','dozientos':'two hundred',
+ 'amigo':'friend, fond','christiano':'Christian','dinero':'money','effecto':'effect, outcome','levante':'the Levant','negocio':'business',
  'libertad':'liberty','luego':'then','officio':'office','alla':'over there','alli':'there','constantinopla':'Constantinople','christiandad':'Christendom','duque':'duke','embaxador':'ambassador','emperador':'emperor','republica':'republic',
  'agora':'now','antes':'before','aqui':'here','assi':'thus','año':'year','berveria':'Barbary','carta':'letter','como':'like, as','copia':'copy','correo':'courier','cosa':'thing','dicha':'the said (f.)','estado':'state','fin':'end','francia':'France','fuerça':'force',
  'galera':'galley','gente':'people','governador':'governor','hasta':'until','hombre':'man','mas':'more','mucho':'much','mucha':'much (f.)','occasion':'occasion','parte':'part','particular':'private person','pero':'but','porque':'because','quando':'when','quanto':'how much, all that',
  'servicio':'service','sumagestad':'His Majesty','turco':'Turk','vuestraalteza':'Your Highness','vuestraexcelencia':'Your Excellency'}
-VIS={'sumagestad':'su magestad','vuestraalteza':'vuestra alteza','vuestraexcelencia':'vuestra excelencia','berveria':'Berveria','francia':'Francia','levante':'Levante','constantinopla':'Constantinopla'}
+VIS={'sumagestad':'su magestad','vuestraalteza':'vuestra alteza','vuestraexcelencia':'vuestra excelencia','berveria':'Berveria','francia':'Francia','levante':'Levante','constantinopla':'Constantinopla','duquedeferrara':'duque de Ferrara','reydefrancia':'rey de Francia','roma':'Roma','susantidad':'su santidad','inglaterra':'Inglaterra','polonia':'Polonia','dozientos':'dozientos','frances':'francés','mente':'-mente','avisa':'avisa(r)','catolico':'católico'}
 def pal(s,lang):
-    v=T.valor(s); w=VIS.get(v,v); w=f'*{w}*' if s in T.INFERIDO else w; n={'go':'90'}.get(s,s).lstrip('^')
+    v=T.valor(s); w=VIS.get(v,v); w=f'*{w}*' if s in T.INFERIDO or s in T.DEDUCIDO_GUZMAN else w; n={'go':'90'}.get(s,s).lstrip('^')
     return (n if n[0].isdigit() else f'`{n}`')+f' {w}'+(f' ({EN[v]})' if lang=='en' else '')+(' (?)' if s=='dru' else '')
 clave=lambda s:unicodedata.normalize('NFD',T.valor(s)).replace('v','u').replace('ç','c')
 num=lambda s:90 if s=='go' else int(re.search(r'\d+',s)[0])
+G1=sorted((s for s in {**T.GUZMAN,**T.DEDUCIDO_GUZMAN} if re.search(r'\d',s)),key=lambda s:(s[0]=='^',num(s))); G2=[s for s in T.GUZMAN if s not in G1]; G2.sort(key=clave)
 W=[s for s in N if s in PROPIOS and s not in T.SIN_LEER and len(T.valor(s))>1]
 TRES=sorted((s for s in W if s[0]=='^'),key=num); DOS=sorted((s for s in W if s[0].isdigit() or s=='go'),key=lambda s:(num(s),s)); LET=[s for s in W if s not in TRES+DOS]
 CR=sorted((s for s in LET if len(s)==3),key=clave); CV=sorted((s for s in LET if len(s)==2),key=clave)
 for ser in (TRES,[s for s in DOS if s!='53:']): v=[clave(s) for s in ser]; assert v==sorted(v),v   # el orden alfabético que se afirma en la página
-nt=sum(Z.values()); sel=sum(n for s,n in Z.items() if '¿' not in S.valor(s)); no=sum(n for s,n in Z.items() if '¿' in T.valor(s)); inf=sum(n for s,n in Z.items() if s in T.INFERIDO or s=='P-'); voc=Z['2']+Z['15']; con=nt-sel-inf; assert (nt,sel,no)==(460,377,0) and inf==voc+8,(nt,sel,inf,no,voc); print(nt,sel,con,inf,voc)
+nt=sum(Z.values()); sel=sum(n for s,n in Z.items() if '¿' not in S.valor(s)); no=sum(n for s,n in Z.items() if '¿' in T.valor(s)); inf=sum(n for s,n in Z.items() if s in T.INFERIDO or s=='P-'); con=nt-sel-inf; assert (nt,sel,inf,no)==(460,377,7,0),(nt,sel,inf,no); print(nt,sel,con,inf)
 def bloque(lang):
     e=lang=='es'; t=lambda a,b:a if e else b
     cab=lambda x:f"| {t('Valor','Value')} | a | e | i | o | u | {x} |"
@@ -68,9 +71,9 @@ def bloque(lang):
 
 {tabla(DOBLE,cab(t("solo","alone")))}
 
-**{t("4. Vocales sueltas.","4. Vowels on their own.")}** {t("Hay dos números para a, e, o. Padilla usa siempre el primero y Zúñiga siempre el segundo. El margen de Guzmán de Silva confirma el `5`; el `2` y el `15` son inferidos:","There are two numbers for a, e, o. Padilla always uses the first and Zúñiga always the second. Guzmán de Silva's margin confirms `5`; `2` and `15` are inferred:")} `3` *`2`* = a · `6` `5` = e · `16` *`15`* = o · `22` = u. {t("La y es `g`; una `L` suelta vale a en Padilla.","The letter y is `g`; a lone `L` is a in Padilla.")}
+**{t("4. Vocales sueltas.","4. Vowels on their own.")}** {t("Hay dos números para a, e, o. Padilla usa siempre el primero y Zúñiga siempre el segundo. El margen de Guzmán de Silva confirma los tres segundos:","There are two numbers for a, e, o. Padilla always uses the first and Zúñiga always the second. Guzmán de Silva's margin confirms all three of the latter:")} `3` `2` = a · `6` `5` = e · `16` `15` = o · `22` = u. {t("La y es `g`; una `L` suelta vale a en Padilla.","The letter y is `g`; a lone `L` is a in Padilla.")}
 
-**{t("5. Palabras con signo propio.","5. Words with a sign of their own.")}** {t("Las numeradas van por orden alfabético. En cursiva, lo deducido por el sentido y por ese orden; lo demás lo dan los textos de la época. Las de dos letras también siguen ese orden, según la consonante y la vocal del signo.","The numbered ones run in Spanish alphabetical order. In italics, what is deduced from the sense and from that order; the rest is given by texts of the time. The two-letter ones follow that order too, by the consonant and vowel of the sign.")}
+**{t("5. Palabras con signo propio.","5. Words with a sign of their own.")}** {t("Van por orden alfabético: las numeradas, por su número, y las de dos letras, por la consonante y la vocal del signo. Entre las que confirman los textos de la época no hay excepciones en las de dos letras ni en las de dos cifras; en las demás hay cuatro. En cursiva, lo deducido por el sentido y por ese orden; lo demás lo dan los textos de la época.","They run in Spanish alphabetical order: the numbered ones by their number, the two-letter ones by the consonant and vowel of the sign. Among those confirmed by texts of the time there are no exceptions in the two-letter or two-digit ones; in the rest there are four. In italics, what is deduced from the sense and from that order; the rest is given by texts of the time.")}
 
 | {t("Serie","Series")} | {t("Signo y palabra","Sign and word")} |
 |:---:|:---|
@@ -78,11 +81,12 @@ def bloque(lang):
 | {t("Número de dos cifras","Two-digit number")} | {lis(DOS)} |
 | {t("Dos letras","Two letters")} | {lis(CV)} |
 | {t("Tres letras","Three letters")} | {lis(CR)} |
-| {t("Solo en Guzmán de Silva","Only in Guzmán de Silva")} | {lis(T.GUZMAN)} |
+| {t("Solo en Guzmán de Silva: números","Only in Guzmán de Silva: numbers")} | {lis(G1)} |
+| {t("Solo en Guzmán de Silva: letras","Only in Guzmán de Silva: letters")} | {lis(G2)} |
 
 {t("`53:` lleva dos puntos encima. `gi` y `si` parecen el mismo signo, escrito por dos manos. El (?) de `dru` es porque el texto de la época dice «particulares», pero el orden alfabético pediría algo como «ginoveses».","`53:` has two dots above. `gi` and `si` look like the same sign, written by two hands. The (?) at `dru` is there because the text of the time says “particulares”, while alphabetical order would call for something like “ginoveses” (Genoese).")}
 
-{t(f"**Cuánta seguridad hay.** De los {nt} signos de la carta de Zúñiga, {sel} (82 %) tienen un valor que ya estaba en la clave cerrada antes de leerla; {con} lo tienen por los textos de la época mirados después; y {inf} son deducidos: {voc} por ser la otra forma de a y o, y ocho más, siete de ellos palabras. Eso mide la clave, no los errores al mirar cada signo.",f"**How certain it is.** Of the {nt} signs in Zúñiga's letter, {sel} (82%) have a value that was already in the key closed before reading it; {con} have one from the texts of the time looked at afterwards; and {inf} are deduced: {voc} because they are the other form of a and o, and eight more, seven of them words. That measures the key, not the mistakes made when looking at each sign.")}
+{t(f"**Cuánta seguridad hay.** De los {nt} signos de la carta de Zúñiga, {sel} (82 %) tienen un valor que ya estaba en la clave cerrada antes de leerla; {con} lo tienen por los textos de la época mirados después; y {inf} son deducidos, seis de ellos palabras. Eso mide la clave, no los errores al mirar cada signo.",f"**How certain it is.** Of the {nt} signs in Zúñiga's letter, {sel} (82%) have a value that was already in the key closed before reading it; {con} have one from the texts of the time looked at afterwards; and {inf} are deduced, six of them words. That measures the key, not the mistakes made when looking at each sign.")}
 '''
 def sec(f,a): t=(R/f).read_text(encoding='utf8').split(a+'\n')[1].split('\n## ')[0]; return [re.sub(r' \([a-e]\)','',' '.join(x.split())) for x in t.split('\n\n') if x.strip() and not x.strip().startswith('- ')]
 def texto(lang):

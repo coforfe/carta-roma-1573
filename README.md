@@ -2,13 +2,13 @@
 
 **English** · [Español](README.es.md)
 
-> **Status: the key has been found and the letter can be read in full, with seven words deduced.** The key was drawn from another letter in the same volume, which survives with its clear text of the time, and tested on a passage that had been set aside. It still needs review by a human expert. [The reading is here](lectura_carta_roma_1573.en.md).
+> **Status: the key has been found and the letter can be read in full, with six words deduced.** The key was drawn from another letter in the same volume, which survives with its clear text of the time, and tested on a passage that had been set aside. It still needs review by a human expert. [The reading is here](lectura_carta_roma_1573.en.md).
 
 **Go to:** [What it says](#what-the-letter-says-in-spanish-and-english) · [The key and the system](#the-key-and-the-cipher-system) · [Recent changes](#recent-changes-and-conclusions) · [Tests](#all-the-tests-in-order) · [What comes next](#what-comes-next) · [Limits](#limits) · [How to reproduce it](#how-to-reproduce-it)
 
 ## Executive summary
 
-*Last updated: 26 December 2026, after the second version of the reading.*
+*Last updated: 26 December 2026, after the full transcription of Guzmán de Silva's letters.*
 
 On 9 March 1573 Don Juan de Zúñiga, Philip II's ambassador in Rome, wrote Don John of Austria a letter that is almost entirely in cipher. It is kept at the Biblioteca Nacional de España (Mss/783, f. 324r). We looked for earlier readings and found none, though the search was not exhaustive; archives have not been searched.
 
@@ -28,8 +28,8 @@ This is a historical and linguistic study. "Cipher", "key" and "decipher" refer 
 
 ### What we do not know
 
-- **Whether seven words are exact.** No text of the time gives them to us. "Effecto" (outcome), "christiano" (Christian) and "Levante" (the Levant) are very probable; "amigo" (friend), "dinero" (money), "hasta" (until) and "quanto" (all that), probable. They come from the alphabetical order of the key and from the sense.
-- **Three other deduced values:** the other form of a and of o, and the group "pl".
+- **Whether six words are exact.** No text of the time confirms them. "Effecto" (outcome), "christiano" (Christian), "Levante" (the Levant) and "hasta" (until) are very probable; "amigo" (friend) and "quanto" (all that), probable. They come from the alphabetical order of the key and from the sense.
+- **One other deduced value:** the group "pl", which occurs once.
 - **Whether Fray Juan Vareli is that Barelli.** It is very probable, but inferred. That the two Acidas were related is a conjecture.
 - **How often the transcription is wrong.** The same reader, a Claude model, made it and rechecked it.
 
@@ -122,27 +122,45 @@ With the doubts and the notes on names: [reading in English](lectura_carta_roma_
 | **pr** | · | `p+` | · | `pb` | · | · |
 | **tr** | `ts` | `t+` | · | · | · | · |
 
-**4. Vowels on their own.** There are two numbers for a, e, o. Padilla always uses the first and Zúñiga always the second. Guzmán de Silva's margin confirms `5`; `2` and `15` are inferred: `3` *`2`* = a · `6` `5` = e · `16` *`15`* = o · `22` = u. The letter y is `g`; a lone `L` is a in Padilla.
+**4. Vowels on their own.** There are two numbers for a, e, o. Padilla always uses the first and Zúñiga always the second. Guzmán de Silva's margin confirms all three of the latter: `3` `2` = a · `6` `5` = e · `16` `15` = o · `22` = u. The letter y is `g`; a lone `L` is a in Padilla.
 
-**5. Words with a sign of their own.** The numbered ones run in Spanish alphabetical order. In italics, what is deduced from the sense and from that order; the rest is given by texts of the time. The two-letter ones follow that order too, by the consonant and vowel of the sign.
+**5. Words with a sign of their own.** They run in Spanish alphabetical order: the numbered ones by their number, the two-letter ones by the consonant and vowel of the sign. Among those confirmed by texts of the time there are no exceptions in the two-letter or two-digit ones; in the rest there are four. In italics, what is deduced from the sense and from that order; the rest is given by texts of the time.
 
 | Series | Sign and word |
 |:---:|:---|
 | Number with an angle above | 102 quando (when) · 103 *quanto* (how much, all that) · 135 servicio (service) · 148 su magestad (His Majesty) · 161 turco (Turk) · 182 vuestra alteza (Your Highness) · 183 vuestra excelencia (Your Excellency) |
 | Two-digit number | 30 *Levante* (the Levant) · 43 mas (more) · 53 mucho (much) · 53: mucha (much (f.)) · 65 negocio (business) · 72 occasion (occasion) · 81 parte (part) · 83 pero (but) · 90 porque (because) |
-| Two letters | `bi` agora (now) · `ci` *amigo* (friend, fond) · `cu` antes (before) · `co` año (year) · `Da` aqui (here) · `fi` assi (thus) · `he` Berveria (Barbary) · `lo` carta (letter) · `Ta` *christiano* (Christian) · `pe` como (like, as) · `xo` copia (copy) · `se` correo (courier) · `gi` cosa (thing) · `si` cosa (thing) · `va` dicha (the said (f.)) · `vu` *dinero* (money) · `Zo` *effecto* (effect, outcome) |
+| Two letters | `bi` agora (now) · `ci` *amigo* (friend, fond) · `cu` antes (before) · `co` año (year) · `Da` aqui (here) · `fi` assi (thus) · `he` Berveria (Barbary) · `lo` carta (letter) · `Ta` *christiano* (Christian) · `pe` como (like, as) · `xo` copia (copy) · `se` correo (courier) · `gi` cosa (thing) · `si` cosa (thing) · `va` dicha (the said (f.)) · `vu` dinero (money) · `Zo` *effecto* (effect, outcome) |
 | Three letters | `flo` estado (state) · `glu` fin (end) · `bri` Francia (France) · `bru` fuerça (force) · `cro` galera (galley) · `dri` gente (people) · `fre` governador (governor) · `gro` *hasta* (until) · `pru` hombre (man) · `dru` particular (private person) (?) |
-| Only in Guzmán de Silva | 31 libertad (liberty) · 36 luego (then) · 73 officio (office) · `ca` alla (over there) · `ce` alli (there) · `Ra` Constantinopla (Constantinople) · `su` christiandad (Christendom) · `Za` duque (duke) · `zu` embaxador (ambassador) · `Bla` emperador (emperor) · 109 republica (republic) |
+| Only in Guzmán de Silva: numbers | 31 libertad (liberty) · 36 luego (then) · 47 -mente (the ending -mente) · 73 officio (office) · 76 orden (order) · 82 paz (peace) · 86 *Polonia* (Poland) · 99 qual (which) · 200 *dozientos* (two hundred) · 109 republica (republic) · 112 resolucion (resolution) · 113 rey (king) · 114 reyna (queen) · 117 rey de Francia (King of France) · 119 Roma (Rome) · 126 secreto (secret) · 128 siempre (always) · 132 señores (lords) · 147 su santidad (His Holiness) · 153 tiempo (time) · 167 verdad (truth) |
+| Only in Guzmán de Silva: letters | `ca` alla (over there) · `ce` alli (there) · `du` armada (fleet) · `fü` avisa(r) (warns) · `fu` aun (even, still) · `mo` católico (Catholic) · `Na` cavallos (horse, cavalry) · `su` christiandad (Christendom) · `Pa` consejo (council) · `Ra` Constantinopla (Constantinople) · `ya` duque (duke) · `Za` duque de Ferrara (Duke of Ferrara) · `zu` embaxador (ambassador) · `Bla` emperador (emperor) · `bre` francés (Frenchman) · `fro` grande (great) · `gre` guerra (war) · `Prä` hermana (sister) · `Pra` hermano (brother) · `pri` hombre (man) · `tru` Inglaterra (England) |
 
 `53:` has two dots above. `gi` and `si` look like the same sign, written by two hands. The (?) at `dru` is there because the text of the time says “particulares”, while alphabetical order would call for something like “ginoveses” (Genoese).
 
-**How certain it is.** Of the 460 signs in Zúñiga's letter, 377 (82%) have a value that was already in the key closed before reading it; 50 have one from the texts of the time looked at afterwards; and 33 are deduced: 25 because they are the other form of a and o, and eight more, seven of them words. That measures the key, not the mistakes made when looking at each sign.
+**How certain it is.** Of the 460 signs in Zúñiga's letter, 377 (82%) have a value that was already in the key closed before reading it; 76 have one from the texts of the time looked at afterwards; and 7 are deduced, six of them words. That measures the key, not the mistakes made when looking at each sign.
 
 <!-- /clave -->
 
 ## Recent changes and conclusions
 
 *The latest is at the top. Earlier sections are kept below, as they were written.*
+
+---
+
+### Guzmán de Silva's letters in full · 26 December 2026
+
+![Above, the end of a line in Zúñiga's letter: su negocio y del dinero. Below it, a crossed-out line by Guzmán de Silva: de sacarle mas dineros y presentes. Further down, two pieces of the margin: de sacarle m, neros y presentes](docs/img/dinero.jpg)
+
+*Above, f. 324r, line 14: "su negocio y del dinero" (his own business and of money). Below it, Guzmán de Silva's letter, f. 566v: "de sacarle mas dineros y presentes" (to get more money and gifts out of him), and two pieces of its margin: "de sacarle m[…]" and "[…]neros y presentes". Photos: Biblioteca Nacional de España, Mss/783, CC BY 4.0; cropped and enlarged, with the values added.*
+
+**In one sentence:** transcribed in full, the three letters confirm the key and "dinero" (money), and correct one sign in the table.
+
+- **The key is the same.** Reading the 113 lines of cipher with the extended key gives 91% of the letters in the margin of the time. The closed key, with nothing added, gives 69%; the best of 200 shuffled keys, 12%.
+- **Now confirmed:** `vu` "dinero", 2 as a and 15 as o. "Dinero" rests on a single passage, where the sign is retouched and crossed out.
+- **Six words are still deduced:** "effecto", "christiano", "Levante", "amigo", "hasta" and "quanto". "Hasta" (until) gains support: it falls between "guerra" and "hermano".
+- **Correction.** The table said that `Za` is "duque" (duke). It is "duque de Ferrara"; "duque" is `ya`. That sign does not occur in Zúñiga's letter, and its reading does not change.
+
+**What cannot be claimed.** This is a comparison, not a blind test: the margin was in view during the transcription. Three signs in those letters (`yi`, `quo` and 108) have no full value, because the margin is cut off.
 
 ---
 
@@ -193,7 +211,7 @@ The score in test 2 measures how closely the sequences of letters resemble the S
 ## What comes next
 
 1. Review of the reading by an expert in palaeography or in the period.
-2. A full transcription of Guzmán de Silva's letters of 1573 (ff. 497, 504 and 566), in case they confirm or correct the seven deduced words.
+2. A search for the six deduced words in other letters with this key.
 3. J. M. Floristán's articles on Barelli (1994 and 1998) and volumes 97 and 102 of the *Colección de documentos inéditos*, in case they quote the letter.
 4. A second, independent transcription, preferably human.
 
@@ -212,13 +230,14 @@ The score in test 2 measures how closely the sequences of letters resemble the S
 | [`lectura_carta_roma_1573.en.md`](lectura_carta_roma_1573.en.md) | **Reading** as continuous text, with doubts and notes |
 | [`lectura_carta_roma_1573.md`](lectura_carta_roma_1573.md) | The same reading, in Spanish, with a modern Spanish version |
 | [`informe_carta_roma_1573.md`](informe_carta_roma_1573.md) | Work log: tests and decisions (in Spanish) |
-| [`resultados/edicion_zuniga_v2.txt`](resultados/edicion_zuniga_v2.txt) | The edition, line by line ([first version](resultados/edicion_zuniga.txt)) |
+| [`resultados/edicion_zuniga_v3.txt`](resultados/edicion_zuniga_v3.txt) | The edition, line by line (earlier: [first](resultados/edicion_zuniga.txt) and [second](resultados/edicion_zuniga_v2.txt)) |
 | [`resultados/transcripcion_v2_zuniga.txt`](resultados/transcripcion_v2_zuniga.txt) | The signs of Zúñiga's letter ([first version](resultados/transcripcion_v1_zuniga.txt)) |
-| [`resultados/anclas_guzman.txt`](resultados/anclas_guzman.txt) | Passages by Guzmán de Silva with their margin of the time |
+| [`resultados/transcripcion_v1_guzman.txt`](resultados/transcripcion_v1_guzman.txt) | The signs of Guzmán de Silva's three letters |
+| [`resultados/margen_guzman.txt`](resultados/margen_guzman.txt) | The decipherment of the time in their margins |
 | [`resultados/transcripcion_v2_padilla.txt`](resultados/transcripcion_v2_padilla.txt) | The signs of Padilla's letter |
 | [`resultados/f562_transcripcion_epoca_estudio.txt`](resultados/f562_transcripcion_epoca_estudio.txt), [`reserva`](resultados/f562_transcripcion_epoca_reserva.txt) | Transcription of the clear text of the time |
 | [`analisis/tabla_roma_1573.py`](analisis/tabla_roma_1573.py) | The closed key used in the tests |
-| [`analisis/tabla_roma_1573_v3.py`](analisis/tabla_roma_1573_v3.py) | What was added afterwards (on top of [v2](analisis/tabla_roma_1573_v2.py)) |
+| [`analisis/tabla_roma_1573_v4.py`](analisis/tabla_roma_1573_v4.py) | What was added afterwards (on top of [v2](analisis/tabla_roma_1573_v2.py) and [v3](analisis/tabla_roma_1573_v3.py)) |
 | [`datos/PROCEDENCIA.md`](datos/PROCEDENCIA.md) | Origin of the photos: URL, date, licence and SHA-256 |
 
 ## How to reproduce it
@@ -231,10 +250,11 @@ python3 -I analisis/prueba_reserva.py . comprobar
 python3 -I analisis/prueba_zuniga.py .
 python3 -I analisis/leer.py . zuniga
 python3 -I analisis/cotejar.py .
-python3 -I analisis/orden_alfabetico.py .
+python3 -I analisis/orden_alfabetico_v2.py .
+python3 -I analisis/cotejar_guzman.py .
 ```
 
-The first command compares hashes; the second and third repeat the tests and write their results again (the third needs *Don Quixote*); the fourth gives the letter syllable by syllable with the closed key; the fifth checks the edition against the extended key; the sixth checks the alphabetical order of the words and reads them next to Guzmán de Silva's margin. The transcription was made by a model looking at the images, so a script cannot repeat it.
+The first command compares hashes; the second and third repeat the tests and write their results again (the third needs *Don Quixote*); the fourth gives the letter syllable by syllable with the closed key; the fifth checks the edition against the extended key; the sixth checks the alphabetical order of the words; the seventh compares Guzmán de Silva's letters with their margins. The transcription was made by a model looking at the images, so a script cannot repeat it.
 
 ## Credits
 

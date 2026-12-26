@@ -1,6 +1,6 @@
 # Don Juan de Zúñiga to Don John of Austria, Rome, 9 March 1573: reading
 
-Biblioteca Nacional de España, Mss/783, f. 324r. Reading of 2026-12-26, with the key taken from another letter in the same volume. Second version: every sign now has a value, although seven words are deduced. It still needs to be checked by an expert. [En español](lectura_carta_roma_1573.md).
+Biblioteca Nacional de España, Mss/783, f. 324r. Reading of 2026-12-26, with the key taken from another letter in the same volume. Third version: every sign has a value, although six words are deduced. It still needs to be checked by an expert. [En español](lectura_carta_roma_1573.md).
 
 ## In a few words
 
@@ -26,7 +26,7 @@ mucha esperança de buen *effecto* (a).
 Ha ablado algunas vezes a estos *turco*s, y para traerlos a que heziessen el rescate que han ofrecido, ha sido menester usar de mucho artificio y saberlos muy bien engañar; y en esto se ha mostrado *hombre* tan
 astuto que se puede creer que sabria, *quando* quisiesse, usar de la mesma arte con los *christiano*s (a).
 
-Pareceme *amigo* (b) de su *negocio* y del *dinero* (b), y un Francisco Acida, que dize que es agente de *Vuestra Excelencia* en *Levante* (a), que passo por *aqui* el sabado, me ha puesto algunas sospechas deste cavallero.
+Pareceme *amigo* (b) de su *negocio* y del *dinero*, y un Francisco Acida, que dize que es agente de *Vuestra Excelencia* en *Levante* (a), que passo por *aqui* el sabado, me ha puesto algunas sospechas deste cavallero.
 *Vuestra Excelencia* podra mandar ynfor(mar) (d) del de lo que sabe; y *hasta* (c) que yo viesse otra *cosa*, sienpre creere que fray Juan Vareli trata *como* deve; *pero*, por cumplir lo que
 *Vuestra Excelencia* me manda, he querido dezir *quanto* (c) he podido entender.
 
@@ -59,16 +59,18 @@ Your Excellency's greatest servant, who kisses your most serene hands, Don Juan 
 
 | Note | Passage | What the paper has | Certainty |
 |:---:|:---|:---|:---:|
-| a | effecto, christiano, Levante (outcome, Christian, the Levant) | word signs that occur only here. In alphabetical order they fall between "duque" and "embaxador", right after "christiandad" and right before "libertad" | inferred, very probable |
-| b | amigo, dinero (friend, money) | the same, between "alli" and "año" and between "dicha" and "duque"; other words would fit | inferred, probable |
-| c | hasta, quanto (until, all that) | signs that no text of the time explains; they fit by sense, and "quanto" also by the order | inferred, probable |
+| a | effecto, christiano, Levante (outcome, Christian, the Levant) | word signs that occur only here. In alphabetical order they fall between "duque de Ferrara" and "embaxador", right after "christiandad" and right before "libertad" | inferred, very probable |
+| b | amigo (friend, fond) | the same, between "alli" and "año"; other words would fit | inferred, probable |
+| c | hasta, quanto (until, all that) | they fit by sense and by the order: "hasta" falls between "guerra" and "hermano", and "quanto" right after "quando" | inferred: "hasta", very probable; "quanto", probable |
 | d | ynfor(mar) del | the paper has "ynfor del"; it looks like a slip by the cipher clerk | inferred |
 | e | tam bien | either "tan bien" (so well) or "también" (also); we prefer "so well" because of the "que" that follows | inferred, probable |
 
-Also, the vowels a, e, o are written here with other numbers (2, 5, 15) than in the letter that gives the key (3, 6, 16). Guzmán de Silva's margin confirms the 5; the 2 and the 15 are inferred. Together they occur 62 times and always fit.
+Also, the vowels a, e, o are written here with other numbers (2, 5, 15) than in the letter that gives the key (3, 6, 16). Guzmán de Silva's margin confirms all three. Here they occur 62 times.
 
 The missing signs have been cleared up with three letters from Guzmán de Silva to Don John of Austria, of 1573 and in the same volume (ff. 497, 504 and 566). They use the same key and carry the decipherment of the time in the margin. That margin gives
-"negocio" (business) and confirms "Vuestra Excelencia", "turco", "hombre", "pero" and "cosa". The other words in notes a, b and c do not occur in the passages we looked at. The sign for "amigo" also looks like the one Guzmán uses for "cri", which makes no sense here.
+"negocio" (business) and "dinero" (money), and confirms "Vuestra Excelencia", "turco", "hombre", "pero" and "cosa". "Dinero" rests on a single passage: the cipher says "sacarle mas [sign]s y presentes" (get more … and gifts out of him) and the margin, "sacarle m[…]neros y presentes".
+
+The words in notes a, b and c are not confirmed. Of these only "quanto" occurs in those letters, and the margin is cut off there. The sign for "amigo" also looks like the one Guzmán uses for "cri", which makes no sense here.
 
 ## What confirms the reading
 
@@ -93,7 +95,7 @@ That "fray Juan Vareli" is Barelli is inferred, very probable. That Francisco wa
 ## Where the key comes from
 
 From the letter that Sancho de Padilla wrote from Genoa on 7 November 1573, in the same volume (ff. 560-561), which keeps its clear text of the time (f. 562). Guzmán de Silva's letters complete it. The system and the tests are in the [report](informe_carta_roma_1573.md) (in Spanish).
-The line-by-line edition is in [`resultados/edicion_zuniga_v2.txt`](resultados/edicion_zuniga_v2.txt), and `python3 -I analisis/cotejar.py .` checks that it matches the output of the table letter by letter.
+The line-by-line edition is in [`resultados/edicion_zuniga_v3.txt`](resultados/edicion_zuniga_v3.txt), and `python3 -I analisis/cotejar.py .` checks that it matches the output of the table letter by letter.
 
 Images: Biblioteca Nacional de España, Mss/783, CC BY 4.0. Bibliography: C. Rosell, [*Historia del combate naval de Lepanto*](https://archive.org/details/historiadelcomba00roseuoft), 1853;
 G. De Caro, [«Barelli, Giovanni»](https://www.treccani.it/enciclopedia/giovanni-barelli_(Dizionario-Biografico)/), *Dizionario Biografico degli Italiani*, 6, 1964;
