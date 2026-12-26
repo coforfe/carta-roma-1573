@@ -35,6 +35,25 @@ Estado a 2026-12-26: **leída**, salvo seis signos. Publicada en https://github.
 - **Resultado:** -2,22; la mejor de 200 barajadas, -2,48; la carta de Padilla, -2,04. Superada, con 83 de 460 signos sin valor en la tabla sellada.
 - **Límite:** 62 de esos 83 son la segunda forma de a, e, o (2, 5, 15), que Padilla no usa.
 
+## Los seis signos sin leer (2026-12-26, después de publicar)
+
+Tres cartas de Guzmán de Silva a don Juan de Austria del mismo tomo (1573, ff. 497, 504 y 566) usan **la misma clave** y llevan al margen el descifrado de la época. Se han copiado solo doce pasajes sueltos, los que dan
+el valor de un signo: `resultados/anclas_guzman.txt`. `analisis/orden_alfabetico.py` comprueba que las palabras con signo propio van por orden alfabético y dice entre cuáles cae cada signo.
+
+| Signo | Valor propuesto | Por qué | Certeza |
+|:---:|:---:|:---|:---:|
+| `65` | negocio | f. 566v: «dexando los `65`s»; el margen dice «dexando los negocios» | comprobado |
+| `30` | Levante | es el número anterior a 31 «libertad»; «agente de Vuestra Excelencia en Levante» | inferido, muy probable |
+| `Po` | efecto | bien mirado es «Zo», entre Za «duque» y zu «embaxador»; «esperança de buen efecto» | inferido, muy probable |
+| `Ia` | cristiano | bien mirado es «Ta», justo después de su «cristiandad»; «usar de la mesma arte con los cristianos» | inferido, muy probable |
+| `ci` | amigo | entre ce «alli» y co «año»; «pareceme amigo de su negocio» | inferido, probable |
+| `vu` | dinero | entre va «dicha» y Za «duque»; «y del dinero» | inferido, probable |
+
+- El pasaje completo quedaría: «Pareceme amigo de su negocio y del dinero, y un Francisco Acida, que dize que es agente de Vuestra Excelencia en Levante…».
+- **Pasan de inferidos a comprobados** por el margen: pru «hombre», 161 «turco» y si «cosa» (este último, en plural).
+- **Límite:** los márgenes se vieron antes de escribir el script; es edición, no prueba. Un solo lector. Las cartas de Guzmán no se han transcrito enteras.
+- **Pendiente:** llevar estos valores a la lectura y a la página publicada, que todavía dicen que hay seis signos sin leer.
+
 ## Lo que es inferido o falta
 
 - **Inferido** por sentido y orden alfabético: 2 a, 5 e, 15 o; P «pl»; 183 «Vuestra Excelencia», 161 «turco», 103 «quanto», 83 «pero», gro «hasta», pru «hombre», si «cosa».

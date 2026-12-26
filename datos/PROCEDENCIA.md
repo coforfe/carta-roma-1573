@@ -1,6 +1,6 @@
 # Procedencia de los datos
 
-Descargas del 2026-12-26, con permiso de la persona usuaria para estos cinco archivos y ninguno más. Los originales de `raw/` no se tocan.
+Descargas del 2026-12-26, con permiso de la persona usuaria para los archivos que se indican y ninguno más. Los originales de `raw/` no se tocan.
 
 ## Biblioteca Nacional de España, Mss/783, imágenes 276 y 491 a 494
 
@@ -20,6 +20,20 @@ Descargas del 2026-12-26, con permiso de la persona usuaria para estos cinco arc
 
 **Comprobado:** cada PDF tiene una página; la fotografía se ha extraído sin cambios en `derivados/imgN.jpeg`; no hay repetidos; el contenido se ha mirado a tamaño pequeño.
 **Inferido:** los folios de la izquierda, por la foliación de los rectos.
+
+## Biblioteca Nacional de España, Mss/783, imágenes 435, 436, 442, 443, 497 y 498
+
+Descargadas el 2026-12-26 con permiso de la persona usuaria para estos seis archivos, para buscar los seis signos sin leer. Misma ficha, mismos derechos y mismo método que las anteriores.
+Fechas y remitente según la ficha 11982 de Cyphersolver; folios de la izquierda, inferidos.
+
+| Archivo | Imagen | Folios (izq. / dcha.) | Contenido | Bytes | Dimensiones (px) | Hora | SHA-256 |
+|:---|:---:|:---:|:---|:---:|:---:|:---:|:---|
+| `raw/bne_mss783_img435.pdf` | 435 | 496v / 497r | Guzmán de Silva, Venecia, 19 de septiembre de 1573: principio, en claro y en cifra | 3.074.342 | 3136 × 2477 | 12:20 | `70a8c4d36451001b8984d04c71a5f408589e7c7e18fe3f704c54c32d7a4bbc72` |
+| `raw/bne_mss783_img436.pdf` | 436 | 497v / 498r | Final de la carta anterior / hoja de avisos en claro | 2.996.043 | 3151 × 2467 | 12:21 | `f31183b33974ba0750d05a6cd7f0cb69e8b20f3a8d5af3f1753959274bfd2448` |
+| `raw/bne_mss783_img442.pdf` | 442 | 503v / 504r | Guzmán de Silva, 26 de septiembre de 1573: principio, en claro y en cifra | 3.161.956 | 3157 × 2448 | 12:22 | `e9b88f33e879ad9b3d919cde918e329d32f6a94cab77a4bc014e72c479e233b1` |
+| `raw/bne_mss783_img443.pdf` | 443 | 504v / 505r | Final en cifra / hoja de avisos en claro | 3.481.686 | 3172 × 2493 | 12:23 | `436d561196c1383a85539437da8de2e83fc60bb03adbbac6564a5551feda08d4` |
+| `raw/bne_mss783_img497.pdf` | 497 | 565v / 566r | Guzmán de Silva, 21 de noviembre de 1573: principio, en claro y en cifra | 3.222.961 | 3199 × 2499 | 12:23 | `ddf5e6530fb09795d6b6469b2051c7321152cef96037c16dd9644908502f62e7` |
+| `raw/bne_mss783_img498.pdf` | 498 | 566v / 567r | Cifra y final / firma | 3.312.649 | 3202 × 2499 | 12:26 | `6c748c4c4f0048a4e81acd242764a1440e75af456de3db60cc228c73f0a29356` |
 
 ## Texto de comparación
 
