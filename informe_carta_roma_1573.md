@@ -1,6 +1,6 @@
 # Carta de don Juan de Zúñiga, Roma, marzo de 1573 (BNE, Mss/783, f. 324r)
 
-Estado a 2026-12-26: **leída**, salvo seis signos. Sin publicar.
+Estado a 2026-12-26: **leída**, salvo seis signos. Publicada en https://github.com/coforfe/carta-roma-1573.
 
 ## En pocas líneas
 
