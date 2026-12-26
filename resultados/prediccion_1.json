@@ -1,0 +1,6 @@
+{"prueba": 1, "fecha": "2026-12-26",
+ "pregunta": "¿La tabla sacada de 560r.1-560v.18 lee 560v.19-561r.5?",
+ "prediccion": "parecido con el texto en claro de la época de 0,70 o más, y por encima de la mejor de 200 tablas barajadas",
+ "la_refutaria": "parecido menor de 0,70 o alcanzado por alguna tabla barajada",
+ "calibracion": {"parecido": 0.913, "barajadas_max": 0.314},
+ "ya_visto": "la cifra reservada se ha copiado y repasado conociendo el sistema; el texto en claro reservado solo se ha visto a tamaño pequeño, sin copiarlo"}
