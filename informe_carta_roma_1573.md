@@ -1,0 +1,46 @@
+# Carta de don Juan de Zúñiga, Roma, marzo de 1573 (BNE, Mss/783, f. 324r)
+
+Estado a 2026-12-26: **leída**, salvo seis signos. Sin publicar.
+
+## En pocas líneas
+
+- La carta es para un «Serenísimo Señor» al que llama «Vuestra Excelencia»: don Juan de Austria (inferido).
+- La clave sale de otra carta del mismo volumen, la de Sancho de Padilla (Génova, 7-11-1573, ff. 560-561), que conserva su texto en claro de la época (f. 562).
+- **Comprobado:** la clave, cerrada antes, lee la parte de Padilla que se había apartado, y también la carta de Zúñiga. Es la misma tabla.
+
+## El sistema
+
+- Un número de 10 a 22 o una letra da la consonante, por orden alfabético: 12 l, 13 m, 14 n, 17 p, 18 qu, 19 r, 20 s, 21 t, 22 v.
+- La marca de detrás da la vocal: cola larga *a*, cruz *e*, palito *i*, cola en b *o*, rasgo encima *u*. Sin marca, la consonante sola.
+- Letra con marca, grupos con r o l: b br, c cr, d dr, f fr, p pr, t tr; B bl, P pl.
+- Vocales sueltas: a 2 o 3, e 5 o 6, o 15 o 16, u 22. Padilla usa siempre 3, 6, 16; Zúñiga, 2, 5, 15.
+- Palabras enteras: sílabas (Da «aquí», lo «carta», dri «gente»), números de dos cifras (43 «más», 53 «mucho») y de tres con ángulo encima (102 «quando», 148 «su magestad»). Cada serie va por orden alfabético.
+- Una cruz encima anula el signo. Tabla completa: `analisis/tabla_roma_1573.py` (sellada) y `analisis/tabla_roma_1573_v2.py` (ampliada).
+
+## Pruebas
+
+### Prueba 1 · La clave en la parte apartada de Padilla (2026-12-26)
+
+- Scripts: `analisis/prueba_reserva.py` · Semilla: 20310001 · Orden: `python3 -I analisis/prueba_reserva.py . comprobar`
+- Resultados: `resultados/prueba1_reserva_comprobar.json` · Predicción sellada: `resultados/prediccion_1.json` (commit 4250a0f)
+- **Antes de mirar:** parecido de 0,70 o más con el texto en claro, y por encima de 200 tablas barajadas.
+- **Resultado:** 0,80; la mejor barajada, 0,33. Superada. En la parte de estudio, 0,91.
+- **Límite:** un solo lector. La cifra apartada se copió y repasó antes de cerrar la clave, y el f. 562 se había visto entero a tamaño pequeño.
+
+### Prueba 2 · La clave sellada en la carta de Zúñiga (2026-12-26)
+
+- Scripts: `analisis/prueba_zuniga.py` · Semilla: 20310002 · Orden: `python3 -I analisis/prueba_zuniga.py .`
+- Resultados: `resultados/prueba2_zuniga.json` · Predicción sellada: no hay; al copiar los signos ya se reconocían palabras.
+- **Medida:** cuánto se parece a castellano cada cuatro letras (Quijote); más cerca de cero es mejor.
+- **Resultado:** -2,22; la mejor de 200 barajadas, -2,48; la carta de Padilla, -2,04. Superada, con 83 de 460 signos sin valor en la tabla sellada.
+- **Límite:** 62 de esos 83 son la segunda forma de a, e, o (2, 5, 15), que Padilla no usa.
+
+## Lo que es inferido o falta
+
+- **Inferido** por sentido y orden alfabético: 2 a, 5 e, 15 o; 183 «Vuestra Excelencia», 161 «turco», 103 «quanto», 83 «pero», gro «hasta», pru «hombre», si «cosa».
+- **Sin leer:** Po, Ia, ci, 65, vu y 30, una vez cada uno. Solo se sabe entre qué palabras caen.
+- **Fecha:** «a IX de março 1573», el día inferido. **Nombres:** «Juan Vareli» y «Francisco Acida», tal como los da la cifra; NO VERIFICADO quiénes son.
+- En Padilla, el signo dru corresponde a «particulares» en el texto en claro; por orden alfabético encajaría mejor «ginoveses» (inferido).
+- **NO VERIFICADO:** que no exista una lectura anterior. No hemos encontrado ninguna en lo mirado hasta ahora; falta una búsqueda propia de esta carta.
+
+Edición línea a línea: `resultados/edicion_zuniga.txt`; cotejo con la tabla: `analisis/cotejar.py`.
