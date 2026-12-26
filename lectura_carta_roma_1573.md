@@ -10,7 +10,7 @@ Precisamente por eso, podría engañar también a otros. Un tal Francisco Acida 
 ## Texto
 
 - *Cursiva*: un signo que vale una palabra entera. `( )`: letras que faltan en la cifra. `{ }`: letra que sobra. `[…]`: signo sin leer.
-- La puntuación, las mayúsculas y la separación de palabras son nuestras. La grafía es la del papel.
+- La puntuación, las mayúsculas y la separación de palabras son nuestras. La grafía es la del papel. La cifra de esta carta no marca ñ, ç ni letras dobles: las hemos puesto nosotros en nueve palabras (ella, esperança, heziessen, engañar, quisiesse, passo, viesse y las dos veces que sale cavallero).
 
 **Sin cifra**
 
@@ -20,7 +20,7 @@ Ser(enissi)mo Señor. Ocho dias avia que
 
 estava *aqui* fray Juan Vareli, *quando* recebi la *carta* de *Vuestra Excelencia* (a) en cifra, en que me manda que advierta si en su modo de ablar da muestras que se puede creer lo que promete.
 
-La relacion que *Vuestra Excelencia* acusa en {e}sta *carta* no vino con ella, y yo he mirado con atencion a este cavalero, y el sabe tam bien (e) dezir lo que quiere que, estandose a su relacion, no se puede dexar de tener
+La relacion que *Vuestra Excelencia* acusa en {e}sta *carta* no vino con ella, y yo he mirado con atencion a este cavallero, y el sabe tam bien (e) dezir lo que quiere que, estandose a su relacion, no se puede dexar de tener
 mucha esperança de buen […] (b).
 
 Ha ablado algunas vezes a estos *turco*s (c), y para traerlos a que heziessen el rescate que han ofrecido, ha sido menester usar de mucho artificio y saberlos muy bien engañar; y en esto se ha mostrado *hombre* (c) tan

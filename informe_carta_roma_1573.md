@@ -39,6 +39,7 @@ Estado a 2026-12-26: **leída**, salvo seis signos. Publicada en https://github.
 
 - **Inferido** por sentido y orden alfabético: 2 a, 5 e, 15 o; P «pl»; 183 «Vuestra Excelencia», 161 «turco», 103 «quanto», 83 «pero», gro «hasta», pru «hombre», si «cosa».
 - **Sin leer:** Po, Ia, ci, 65, vu y 30, una vez cada uno. Solo se sabe entre qué palabras caen.
+- **Ortografía:** La cifra de esta carta no marca ñ, ç ni letras dobles: las hemos puesto nosotros en nueve palabras (ella, esperança, heziessen, engañar, quisiesse, passo, viesse y las dos veces que sale cavallero). Corregido el 2026-12-26: antes decíamos solo que era la del papel.
 - **Fecha:** «a IX de março 1573»; coincide con el 9 de marzo que da la ficha 11982 de Cyphersolver.
 - **Nombres:** «Juan Vareli» y «Francisco Acida». Leídos solo con la clave (commit 18c9811) y buscados después: el *Dizionario Biografico degli Italiani* tiene a Giovanni Barelli, «Bareli, Vareli», caballero de San Juan, y a
   Giovanni Acida, sacerdote de Rodas, enfrentados desde 1570. Que sea el mismo Barelli es inferido, muy probable.

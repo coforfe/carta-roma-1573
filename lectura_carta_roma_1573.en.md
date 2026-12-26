@@ -10,7 +10,7 @@ For that very reason he could trick others too. A certain Francisco Acida has al
 ## Text
 
 - *Italics*: one sign that stands for a whole word. `( )`: letters missing from the cipher. `{ }`: a letter too many. `[…]`: unread sign.
-- Punctuation, capitals and word division are ours. The spelling is that of the paper.
+- Punctuation, capitals and word division are ours. The spelling is that of the paper. The cipher of this letter does not mark ñ, ç or double letters: we have added them in nine words (ella, esperança, heziessen, engañar, quisiesse, passo, viesse and both times cavallero occurs).
 
 **In clear**
 
@@ -20,7 +20,7 @@ Ser(enissi)mo Señor. Ocho dias avia que
 
 estava *aqui* fray Juan Vareli, *quando* recebi la *carta* de *Vuestra Excelencia* (a) en cifra, en que me manda que advierta si en su modo de ablar da muestras que se puede creer lo que promete.
 
-La relacion que *Vuestra Excelencia* acusa en {e}sta *carta* no vino con ella, y yo he mirado con atencion a este cavalero, y el sabe tam bien (e) dezir lo que quiere que, estandose a su relacion, no se puede dexar de tener
+La relacion que *Vuestra Excelencia* acusa en {e}sta *carta* no vino con ella, y yo he mirado con atencion a este cavallero, y el sabe tam bien (e) dezir lo que quiere que, estandose a su relacion, no se puede dexar de tener
 mucha esperança de buen […] (b).
 
 Ha ablado algunas vezes a estos *turco*s (c), y para traerlos a que heziessen el rescate que han ofrecido, ha sido menester usar de mucho artificio y saberlos muy bien engañar; y en esto se ha mostrado *hombre* (c) tan
