@@ -6,7 +6,7 @@
 
 > **Estado: la clave está encontrada y la carta se lee entera, con seis palabras deducidas.** La clave se sacó de otra carta del mismo tomo, que conserva su texto en claro de la época, y se comprobó en un trozo guardado aparte. Falta que la revise una persona experta. [Aquí está la lectura](lectura_carta_roma_1573.md).
 
-**Ir a:** [Qué dice](#qué-dice-la-carta-en-español-y-en-inglés) · [La clave y el sistema](#la-clave-y-el-sistema-de-cifrado) · [Cambios recientes](#cambios-recientes-y-conclusiones) · [Pruebas](#todas-las-pruebas-en-orden) · [Lo siguiente](#lo-siguiente) · [Límites](#límites) · [Cómo reproducirlo](#cómo-reproducirlo)
+**Ir a:** [Contexto y personajes](#contexto-histórico-y-personajes) · [Qué dice](#qué-dice-la-carta-en-español-y-en-inglés) · [La clave y el sistema](#la-clave-y-el-sistema-de-cifrado) · [Cambios recientes](#cambios-recientes-y-conclusiones) · [Pruebas](#todas-las-pruebas-en-orden) · [Lo siguiente](#lo-siguiente) · [Límites](#límites) · [Cómo reproducirlo](#cómo-reproducirlo)
 
 ## Resumen ejecutivo
 
@@ -36,6 +36,37 @@ Este es un estudio histórico y lingüístico. «Cifra», «clave» y «descifra
 - **Cuánto falla la transcripción.** La hizo y la repasó el mismo lector, un modelo de Claude.
 
 Es un proyecto hermano de las cartas de 1575 de [París](https://github.com/coforfe/carta-paris-1575) y del [duque de Gandía](https://github.com/coforfe/carta-gandia-1575), del mismo tomo; de las cartas de Londres de [1687](https://github.com/coforfe/carta-londres-1687) y [1624](https://github.com/coforfe/carta-londres-1624), y de las [cartas de Carlos V de 1530](https://github.com/coforfe/cartas-carlosv-1530).
+
+<!-- contexto -->
+## Contexto histórico y personajes
+
+**Por qué se escribió.** Había pasado año y medio desde la victoria de Lepanto y la alianza contra los turcos se deshacía. Venecia firmó la paz por su cuenta el 7 de marzo, dos días antes de esta carta. Don Juan mandaba la flota y necesitaba informadores en Levante, es decir, en el Mediterráneo oriental.
+
+**Qué preocupaba.** Hasta dónde fiarse. Fray Juan Vareli habla muy bien y ha sabido engañar a unos turcos presos para que paguen su rescate. Justo por eso, piensa Zúñiga, sabría engañar también a los cristianos.
+
+**Quién es quién**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:John_of_Austria_portrait.jpg"><img src="docs/img/retratos/1573_don_juan_de_austria.jpg" width="110" alt="Retrato de Don Juan de Austria"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Juan_de_Austria">Don Juan de Austria</a></b><br>recibe la carta</sub></td>
+</tr>
+</table>
+
+- *Escribe:* **[Juan de Zúñiga](https://es.wikipedia.org/wiki/Juan_de_Z%C3%BA%C3%B1iga_y_Reques%C3%A9ns)**, embajador de Felipe II en Roma.
+- *Recibe:* **[don Juan de Austria](https://es.wikipedia.org/wiki/Juan_de_Austria)**, hermanastro de Felipe II y vencedor de Lepanto.
+- *Se menciona a:* **[fray Juan Vareli](https://www.treccani.it/enciclopedia/giovanni-barelli_%28Dizionario-Biografico%29/)** (en italiano), muy probablemente Giovanni Barelli, caballero de Malta y espía; y **Francisco Acida**, que se dice agente de don Juan y habla mal de Vareli.
+
+*Cada nombre lleva a su biografía, casi siempre en Wikipedia, y cada retrato, a su original. Los nombres sin enlace son de personas de las que no hemos encontrado una biografía segura.*
+
+<details><summary><b>Retratos: autores, fechas y licencias</b></summary>
+
+Los retratos vienen de [Wikimedia Commons](https://commons.wikimedia.org/), recortados y reducidos. No todos son de la época de la carta. Autor, fecha e identificación son los que da Commons.
+
+- **Don Juan de Austria:** Alonso Sánchez Coello, 1567. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:John_of_Austria_portrait.jpg)
+
+</details>
+
+<!-- /contexto -->
 
 ## Qué dice la carta, en español y en inglés
 
@@ -292,3 +323,4 @@ Los análisis se escribieron y ejecutaron con ayuda de Claude (Anthropic) como a
 - **Código** (`analisis/`): [MIT](LICENSE).
 - **Informes, textos, figuras y resultados:** [CC BY 4.0](LICENSE-CC-BY-4.0.md).
 - **Fotografías:** Biblioteca Nacional de España, CC BY 4.0.
+- **Retratos:** Wikimedia Commons, cada uno con la licencia que se indica en [su apartado](#contexto-histórico-y-personajes).

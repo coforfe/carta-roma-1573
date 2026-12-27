@@ -6,7 +6,7 @@
 
 > **Status: the key has been found and the letter can be read in full, with six words deduced.** The key was drawn from another letter in the same volume, which survives with its clear text of the time, and tested on a passage that had been set aside. It still needs review by a human expert. [The reading is here](lectura_carta_roma_1573.en.md).
 
-**Go to:** [What it says](#what-the-letter-says-in-spanish-and-english) · [The key and the system](#the-key-and-the-cipher-system) · [Recent changes](#recent-changes-and-conclusions) · [Tests](#all-the-tests-in-order) · [What comes next](#what-comes-next) · [Limits](#limits) · [How to reproduce it](#how-to-reproduce-it)
+**Go to:** [Context and people](#historical-context-and-people) · [What it says](#what-the-letter-says-in-spanish-and-english) · [The key and the system](#the-key-and-the-cipher-system) · [Recent changes](#recent-changes-and-conclusions) · [Tests](#all-the-tests-in-order) · [What comes next](#what-comes-next) · [Limits](#limits) · [How to reproduce it](#how-to-reproduce-it)
 
 ## Executive summary
 
@@ -36,6 +36,37 @@ This is a historical and linguistic study. "Cipher", "key" and "decipher" refer 
 - **How often the transcription is wrong.** The same reader, a Claude model, made it and rechecked it.
 
 It is a sister project of the letters of 1575 from [Paris](https://github.com/coforfe/carta-paris-1575) and from the [Duke of Gandía](https://github.com/coforfe/carta-gandia-1575), in the same volume; of the London letters of [1687](https://github.com/coforfe/carta-londres-1687) and [1624](https://github.com/coforfe/carta-londres-1624); and of the [letters of Charles V of 1530](https://github.com/coforfe/cartas-carlosv-1530).
+
+<!-- contexto -->
+## Historical context and people
+
+**Why it was written.** A year and a half had passed since the victory at Lepanto, and the alliance against the Turks was falling apart. Venice signed a separate peace on 7 March, two days before this letter. Don John commanded the fleet and needed informants in the Levant, the eastern Mediterranean.
+
+**What was worrying them.** How far to trust him. Fray Juan Vareli speaks very well and has managed to trick some Turkish prisoners into paying their ransom. For that very reason, Zúñiga thinks, he could deceive Christians too.
+
+**Who is who**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:John_of_Austria_portrait.jpg"><img src="docs/img/retratos/1573_don_juan_de_austria.jpg" width="110" alt="Portrait of Don John of Austria"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/John_of_Austria">Don John of Austria</a></b><br>recipient</sub></td>
+</tr>
+</table>
+
+- *Writer:* **[Juan de Zúñiga](https://en.wikipedia.org/wiki/Juan_de_Z%C3%BA%C3%B1iga_y_Requesens)**, Philip II's ambassador in Rome.
+- *Recipient:* **[Don John of Austria](https://en.wikipedia.org/wiki/John_of_Austria)**, Philip II's half-brother and the victor of Lepanto.
+- *Mentioned:* **[Fray Juan Vareli](https://www.treccani.it/enciclopedia/giovanni-barelli_%28Dizionario-Biografico%29/)** (in Italian), very probably Giovanni Barelli, a knight of Malta and spy; and **Francisco Acida**, who calls himself Don John's agent and speaks ill of Vareli.
+
+*Each name leads to a biography, almost always on Wikipedia, and each portrait to its original. Names without a link are people for whom we have not found a biography we can be sure of.*
+
+<details><summary><b>Portraits: artists, dates and licences</b></summary>
+
+The portraits come from [Wikimedia Commons](https://commons.wikimedia.org/), cropped and reduced. Not all of them are from the time of the letter. Artist, date and identification are those given by Commons.
+
+- **Don John of Austria:** Alonso Sánchez Coello, 1567. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:John_of_Austria_portrait.jpg)
+
+</details>
+
+<!-- /contexto -->
 
 ## What the letter says, in Spanish and English
 
@@ -292,3 +323,4 @@ The analyses were written and run with the help of Claude (Anthropic) as a progr
 - **Code** (`analisis/`): [MIT](LICENSE).
 - **Reports, text, figures and results:** [CC BY 4.0](LICENSE-CC-BY-4.0.md).
 - **Photographs:** Biblioteca Nacional de España, CC BY 4.0.
+- **Portraits:** Wikimedia Commons, each under the licence given in [its section](#historical-context-and-people).
