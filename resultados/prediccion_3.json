@@ -1,0 +1,9 @@
+{"prueba": 3, "fecha": "2026-12-27",
+ "pregunta": "¿La tabla en uso (v4, sacada de las cartas de 1573) lee la carta de Guzmán de Silva del 12 de septiembre de 1572 (f. 259), un año anterior?",
+ "medida": "la misma de cotejar_guzman.py: parte de las letras del descifrado de la época, escrito entre líneas, que sale seguida (tramos de 4 letras o más) y en su sitio en la lectura de la cifra con la v4",
+ "prediccion": "0,70 o más, y por encima de la mejor de 200 tablas con los valores barajados (semilla 20310003 + 0 = 20310003 no; se usa 20310004)",
+ "la_refutaria": "menos de 0,70, o alcanzado por alguna tabla barajada; por debajo de 0,40 diría que la carta de 1572 usa otra clave",
+ "control_positivo": "las cartas de Guzmán de Silva de 1573: 0,908 con la v4 (resultados/cotejo_guzman.json)",
+ "control_negativo": "200 tablas barajadas; en 1573 la mejor dio 0,124",
+ "tabla_sha256": {"tabla_roma_1573_v4.py": "cc19f6cb1245f5c9497333b71aaca533fcfa3bc89418597b3d4cf4d2e7667bd3", "tabla_roma_1573_v3.py": "ffe57e3cd1549a01d5eb992eb2d2afbff12cadaeae8132864bff54fa779e2598"},
+ "ya_visto": "las imágenes 221 y 222 a tamaño reducido (un tercio), sin copiar signos ni descifrado. No es una prueba ciega: al copiar la cifra se verá el descifrado encima. Las seis últimas líneas de cifra del 259r y las dos últimas del 259v no llevan descifrado a la vista: su lectura será nueva y no entra en la medida."}
