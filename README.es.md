@@ -56,6 +56,20 @@ Es un proyecto hermano de las cartas de 1575 de [París](https://github.com/cofo
 - *Recibe:* **[don Juan de Austria](https://es.wikipedia.org/wiki/Juan_de_Austria)**, hermanastro de Felipe II y vencedor de Lepanto.
 - *Se menciona a:* **[fray Juan Vareli](https://www.treccani.it/enciclopedia/giovanni-barelli_%28Dizionario-Biografico%29/)** (en italiano), muy probablemente Giovanni Barelli, caballero de Malta y espía; y **Francisco Acida**, que se dice agente de don Juan y habla mal de Vareli.
 
+### La otra carta de esta página
+
+**Diego Guzmán de Silva, embajador en Venecia → Don Juan de Austria.** *Venecia, 12 de septiembre de 1572. Mss/783, f. 259r-v.* Venecia cree que don Juan de Austria no quiere seguir la campaña contra los turcos. El embajador español se lo cuenta en cifra y busca la manera de tranquilizar a los venecianos.
+
+**Por qué se escribió.** Era el verano siguiente a Lepanto y los aliados, España, el papa y Venecia, volvían a salir contra los turcos. Una parte de la flota se había adelantado sin don Juan. Él llegó a Corfú, no la encontró y le ordenó volver. En Venecia lo supieron por cartas del 28 de agosto y se alarmaron.
+
+**Qué preocupaba.** Que la alianza se rompiera por la desconfianza. Algunos venecianos pensaban que a don Juan no lo detenía el mal tiempo, sino el enfado porque no lo habían esperado en Corfú. «Como son muchos y sospechosos, qualquiera cosa les mue[ve]», escribe Guzmán. Como nadie se lo había dicho a él abiertamente, prefirió no dar explicaciones y se lo contó al nuncio, que habló con ellos y los calmó. La flota había salido por fin de Corfú el 8 de septiembre, cuatro días antes de esta carta. La campaña fracasó ante Navarino, y en marzo Venecia firmó la paz por su cuenta.
+
+- *Escribe:* **[Diego Guzmán de Silva](https://es.wikipedia.org/wiki/Diego_Guzm%C3%A1n_de_Silva)**, embajador de Felipe II en Venecia.
+- *Recibe:* **[don Juan de Austria](https://es.wikipedia.org/wiki/Juan_de_Austria)**, hermanastro de Felipe II y jefe de la flota aliada.
+- *Se menciona a:* «estos señores», el gobierno de Venecia; y el **[nuncio](https://es.wikipedia.org/wiki/Inocencio_IX)**, el embajador del papa en Venecia, Giovanni Antonio Facchinetti, que años después fue el papa Inocencio IX.
+
+[Su ficha en la serie](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md#carta-1572) · [Cómo se comprobó la clave en ella](#la-clave-de-1573-lee-una-carta-de-1572--27-de-diciembre-de-2026)
+
 *Cada nombre lleva a su biografía, casi siempre en Wikipedia, y cada retrato, a su original. Los nombres sin enlace son de personas de las que no hemos encontrado una biografía segura.*
 
 <details><summary><b>Retratos: autores, fechas y licencias</b></summary>

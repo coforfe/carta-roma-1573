@@ -56,6 +56,20 @@ It is a sister project of the letters of 1575 from [Paris](https://github.com/co
 - *Recipient:* **[Don John of Austria](https://en.wikipedia.org/wiki/John_of_Austria)**, Philip II's half-brother and the victor of Lepanto.
 - *Mentioned:* **[Fray Juan Vareli](https://www.treccani.it/enciclopedia/giovanni-barelli_%28Dizionario-Biografico%29/)** (in Italian), very probably Giovanni Barelli, a knight of Malta and spy; and **Francisco Acida**, who calls himself Don John's agent and speaks ill of Vareli.
 
+### The other letter on this page
+
+**Diego Guzmán de Silva, ambassador in Venice → Don John of Austria.** *Venice, 12 September 1572. Mss/783, f. 259r-v.* Venice believes that Don John of Austria does not want to go on with the campaign against the Turks. The Spanish ambassador tells him so in cipher and looks for a way to calm the Venetians.
+
+**Why it was written.** It was the summer after Lepanto, and the allies, Spain, the pope and Venice, were setting out against the Turks again. Part of the fleet had gone ahead without Don John. He reached Corfu, did not find it and ordered it to come back. Venice learned of this from letters of 28 August and took alarm.
+
+**What was worrying them.** That distrust might break the alliance. Some Venetians thought that what held Don John back was not bad weather but anger that they had not waited for him at Corfu. “As they are many and suspicious, anything moves them”, Guzmán writes. As nobody had said it to him openly, he chose not to offer explanations and told the nuncio, who spoke to them and calmed them. The fleet had at last left Corfu on 8 September, four days before this letter. The campaign failed at Navarino, and in March Venice signed a separate peace.
+
+- *Writer:* **[Diego Guzmán de Silva](https://en.wikipedia.org/wiki/Diego_Guzm%C3%A1n_de_Silva)**, Philip II's ambassador in Venice.
+- *Recipient:* **[Don John of Austria](https://en.wikipedia.org/wiki/John_of_Austria)**, Philip II's half-brother and commander of the allied fleet.
+- *Mentioned:* “these lords”, the government of Venice; and the **[nuncio](https://en.wikipedia.org/wiki/Pope_Innocent_IX)**, the pope's ambassador in Venice, Giovanni Antonio Facchinetti, who years later became Pope Innocent IX.
+
+[Its entry in the series](https://github.com/coforfe/cartas-cifradas/blob/main/README.md#carta-1572) · [How the key was tested on it](#the-1573-key-reads-a-letter-of-1572--27-december-2026)
+
 *Each name leads to a biography, almost always on Wikipedia, and each portrait to its original. Names without a link are people for whom we have not found a biography we can be sure of.*
 
 <details><summary><b>Portraits: artists, dates and licences</b></summary>
