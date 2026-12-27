@@ -35,6 +35,15 @@ Fechas y remitente según la ficha 11982 de Cyphersolver; folios de la izquierda
 | `raw/bne_mss783_img497.pdf` | 497 | 565v / 566r | Guzmán de Silva, 21 de noviembre de 1573: principio, en claro y en cifra | 3.222.961 | 3199 × 2499 | 12:23 | `ddf5e6530fb09795d6b6469b2051c7321152cef96037c16dd9644908502f62e7` |
 | `raw/bne_mss783_img498.pdf` | 498 | 566v / 567r | Cifra y final / firma | 3.312.649 | 3202 × 2499 | 12:26 | `6c748c4c4f0048a4e81acd242764a1440e75af456de3db60cc228c73f0a29356` |
 
+## Descargas del 2026-12-27 (f. 259, Guzmán de Silva, 12 de septiembre de 1572)
+
+Autorizadas por la persona usuaria el 2026-12-27 («Sí, las 20»). Visor `https://bnedigital.bne.es/bd/es/viewer?id=96dbbaf0-f5b9-43f1-aaf8-6f1d35c6fdc2&page=N`, botón «Descargar», «PDF de esta página». Dominio público, CC BY 4.0, «Biblioteca Nacional de España, Mss/783». Fecha y remitente según `CartaGandia1575/borradores/otras_cartas_mss783.md`; folios de la izquierda, por mirar.
+
+| Archivo | Imagen | Folios | Contenido | Bytes | Dimensiones (px) | Hora | SHA-256 |
+|:---|:---:|:---:|:---|:---:|:---:|:---:|:---|
+| `raw/bne_mss783_img221.pdf` | 221 | ? / 259r | Guzmán de Silva, 12-9-1572: en claro y en cifra, con solución entre líneas | 3.163.470 | 3203 × 2485 | 10:16 | `8216edb11e2c2c7f8812a4649de6f3d89b29b7625d8462627026871b327db344` |
+| `raw/bne_mss783_img222.pdf` | 222 | 259v / ? | Continuación de la carta anterior | 3.092.924 | 3236 × 2499 | 10:18 | `fb24290497ff3bd949f0241a69759a40da2a19f3d9d443f05f3260bdcb9a90e3` |
+
 ## Texto de comparación
 
 - `datos/referencia/pg2000_es_quijote.txt`: Cervantes, *Don Quijote*, Project Gutenberg (https://www.gutenberg.org/cache/epub/2000/pg2000.txt). Copiado del proyecto de Gandía el 2026-12-26, sin descarga nueva. Solo se usa para medir si un texto suena a castellano.
