@@ -158,7 +158,7 @@ With the doubts and the notes on names: [reading in English](lectura_carta_roma_
 **In one sentence:** the key also works in a letter written six months earlier, which was not used to build it.
 
 - **Test 3, with a prediction saved before the signs were copied.** The closed key of test 1, unchanged, recovers 70 % of the letters of the decipherment of the time; 70 % was required. The enlarged key recovers 89 %. The best of 200 shuffled keys reaches 12 %.
-- **The last two lines carry no decipherment** and are read with the key alone: "es menester llevar todas estas, porque son naturales en las repúblicas" ("all of these must be taken, for they are natural in republics").
+- **The last two lines carry no decipherment** and are read with the key alone: "es menester llevar todas este`xs`, porque son naturales en las repúblicas" ("all these … must be taken, for they are natural in republics"). The sign `xs` occurs in no other letter, so that word is not read in full.
 - **New values, inferred:** `vo` "diligencia", 106 "razón", and the numbers with two dots above (`14:` nu, `4:` de). Three signs look like nulls.
 - **A new doubt:** in 1572 the sign `vu` is "Corfu", while in 1573 it seemed to be "dinero" (money). The table may have changed that sign between the two letters.
 

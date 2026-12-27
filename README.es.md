@@ -158,7 +158,7 @@ Con las dudas, la versión en castellano de hoy y las notas sobre los nombres: [
 **En una frase:** la clave sirve también en una carta escrita seis meses antes, que no se había usado para hacerla.
 
 - **Prueba 3, con predicción guardada antes de copiar los signos.** Con la clave cerrada de la prueba 1, sin tocar nada, sale el 70 % de las letras del descifrado de la época; se pedía el 70 %. Con la clave ampliada, el 89 %. La mejor de 200 claves barajadas llega al 12 %.
-- **Los dos últimos renglones no llevan descifrado** y se leen solo con la clave: «es menester llevar todas estas, porque son naturales en las repúblicas».
+- **Los dos últimos renglones no llevan descifrado** y se leen solo con la clave: «es menester llevar todas este`xs`, porque son naturales en las repúblicas». El signo `xs` no sale en ninguna otra carta, así que esa palabra no se lee entera.
 - **Valores nuevos, inferidos:** `vo` «diligencia», 106 «razón» y los números con dos puntos encima (`14:` nu, `4:` de). Hay tres signos que parecen nulos.
 - **Una duda nueva:** en 1572 el signo `vu` es «Corfú», y en 1573 parecía «dinero». Puede que la tabla cambiara ese signo entre una carta y otra.
 
