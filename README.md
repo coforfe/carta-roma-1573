@@ -2,7 +2,7 @@
 
 **English** · [Español](README.es.md)
 
-**Part of the series [Letters in cipher, 1530-1687](https://github.com/coforfe/cartas-cifradas/blob/main/README.md).** It gathers all the letters in historical order, with [the context and the people of this one](https://github.com/coforfe/cartas-cifradas/blob/main/README.md#carta-1573).
+**Part of the series [Letters in cipher, 1524-1687](https://github.com/coforfe/cartas-cifradas/blob/main/README.md).** It gathers all the letters in historical order, with [the context and the people of this one](https://github.com/coforfe/cartas-cifradas/blob/main/README.md#carta-1573).
 
 > **Status: the key has been found and the letter can be read in full, with six words deduced.** The key was drawn from another letter in the same volume, which survives with its clear text of the time, and tested on a passage that had been set aside. It still needs review by a human expert. [The reading is here](lectura_carta_roma_1573.en.md).
 
