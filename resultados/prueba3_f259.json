@@ -1,0 +1,22 @@
+{
+ "sellada": 0.7,
+ "v2": 0.849,
+ "v4": 0.886,
+ "por_bloque_v4": {
+  "259r": 0.919,
+  "259v": 0.762
+ },
+ "barajadas_max": 0.116,
+ "signos": 476,
+ "distintos": 95,
+ "letras_descifrado": 856,
+ "signos_sin_valor_v4": [
+  "14:",
+  "4:",
+  "^106",
+  "vo",
+  "∂"
+ ],
+ "lectura_nueva_259v_6_7": "e s me ne s te r le va r to da s e s te za s porque so n na tu ra le s e n la s republica s",
+ "superada": true
+}

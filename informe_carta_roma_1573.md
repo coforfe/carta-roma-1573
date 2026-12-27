@@ -35,6 +35,20 @@ Estado a 2026-12-26: **leída** entera; seis palabras son deducidas. Publicada e
 - **Resultado:** -2,22; la mejor de 200 barajadas, -2,48; la carta de Padilla, -2,04. Superada, con 83 de 460 signos sin valor en la tabla sellada.
 - **Límite:** 62 de esos 83 son la segunda forma de a, e, o (2, 5, 15), que Padilla no usa.
 
+### Prueba 3 · La clave de 1573 en una carta de 1572 (f. 259) (2026-12-27)
+
+- Scripts: `analisis/prueba_f259.py` · Semilla: 20310004 · Orden: `python3 -I analisis/prueba_f259.py . ver`
+- Resultados: `resultados/prueba3_f259.json` · Predicción sellada: `resultados/prediccion_3.json` (commit baf302c, antes de copiar ningún signo). Transcripción y descifrado congelados en el commit 02f04db, antes de medir.
+- **Qué es:** Guzmán de Silva a don Juan de Austria, Venecia, 12 de septiembre de 1572 (imágenes 221 y 222, descargadas hoy con permiso). Es un año anterior a las cartas de las que sale la tabla. Lleva el descifrado de la época escrito entre líneas, salvo los dos últimos renglones del 259v.
+- **Antes de mirar:** la tabla v4, sin tocarla, debe sacar el 70 % o más de las letras del descifrado de la época y superar a la mejor de 200 tablas barajadas. Por debajo del 40 %, la carta de 1572 usaría otra clave.
+- **Resultado:** **0,886**; la mejor barajada, 0,116. **Superada.** En el 259r, 0,919; en el 259v, 0,762, porque el pliegue oculta el final de tres renglones. Con la tabla sellada sola, 0,700; con la v2, 0,849.
+- **La clave es la misma en 1572 y en 1573 (comprobado).** 476 signos y 95 distintos; solo cinco no tienen valor en la v4.
+- **Valores nuevos, por el descifrado de la época (inferidos, una sola vez cada uno):** `vo` «diligencia» («otra `vo`»), `106` «razón» («que es `106`»; cae entre 103 «quanto» y 109 «república», como pide el orden alfabético), `14:` «nu» («`14:`ncio»), `4:` «de» («de los `4:` la armada»). `3*`, `∂` y `4*` van detrás de «entender», donde el descifrado solo dice «que»: probablemente nulos. `20*` sale dos veces («porque … `20*` tarles», «lo que `20*` avia») sin valor claro.
+- **Conflicto abierto:** en 259r.6 la cifra dice «esperado en `vu`», muy claro, y el descifrado, «en Corfu». En el f. 566v (1573), `vu` se leyó «dinero», pero allí el signo está retocado y tachado y el margen está cortado. NO VERIFICADO cuál es el valor de la tabla, ni si cambió de un año a otro. El orden alfabético favorece «dinero».
+- **Lectura nueva (sin descifrado de la época, 259v.6-7):** «es menester llevar todas este`xs` porque son naturales en las republicas». `xs` no sale en las otras cartas: la palabra no se lee entera.
+- **Correcciones de edición, no medidas:** en 259r.6, el «10» de «Corfu `10` hecho» es mejor «16» (o). Varios `21+` de esta mano valen «ti» o «ta» por el sentido (resentido, certifico, satisfechos, esta): el trazo de la marca no se distingue bien en la foto.
+- **Límite:** un solo lector, con la clave conocida y el descifrado a la vista mientras copiaba; no es una prueba ciega. Lo que da fuerza al resultado es que la tabla está cerrada desde el 2026-12-26 y no se ha tocado, y el control barajado.
+
 ## Los seis signos que faltaban (2026-12-26, después de publicar)
 
 Tres cartas de Guzmán de Silva a don Juan de Austria del mismo tomo (1573, ff. 497, 504 y 566) usan **la misma clave** y llevan al margen el descifrado de la época. Se han copiado solo quince pasajes sueltos, los que dan
