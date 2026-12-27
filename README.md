@@ -203,6 +203,20 @@ With the doubts and the notes on names: [reading in English](lectura_carta_roma_
 
 ---
 
+### The sign `vu` in three letters · 27 December 2026
+
+![Four enlarged crops: a, a small raised "vu" on f. 259r; b, a normal-size "vu" on f. 324r; c, a struck-out and retouched sign on f. 566v; d, "zu" on the same f. 566v, with its tail going down](docs/img/formas_vu.jpg)
+
+*a) f. 259r, line 6 (1572); b) f. 324r, line 14 (1573); c) f. 566v, line 3 (1573); d) "zu" on f. 566v, line 1. Images: Biblioteca Nacional de España, Mss/783, CC BY 4.0; cropped, enlarged and combined.*
+
+- **Cyphersolver asked:** in 1572 `vu` is "Corfu", and in 1573 it was read "dinero" (money). Is there a mark that separates two signs?
+- **We saw no mark** (checked on the images). On f. 259r (a) the sign is smaller and raised; on f. 324r (b), normal size. These are different hands, which alone does not make two signs.
+- **"Corfu" is sure and "dinero" is not.** On f. 259r the period decipherment gives it. On f. 324r, "dinero" comes only from the sense and the alphabetical order.
+- **The one on f. 566v is unclear** (c). It is struck out and retouched, and its first stroke goes down with a tail, like the `zu` ("ambassador") on the same page (d). The secretary may have corrected a `zu` into a `vu`. The margin reads "…neros y presentes", which supports "dineros" (money), but it is not clean evidence for the sign.
+- **Still open** (NOT VERIFIED): either the table changed `vu` between 1572 and 1573, or "dinero" is a misreading.
+
+---
+
 ### The 1573 key reads a letter of 1572 · 27 December 2026
 
 ![Three lines of Guzmán de Silva's letter: cipher numbers and, above each line, the decipherment of the time: y no an faltado algunos que an pensa[do], a V. Ex.a ... sino el haver resentido, otra diligencia como eran obligados](docs/img/f259.jpg)

@@ -203,6 +203,20 @@ Con las dudas, la versión en castellano de hoy y las notas sobre los nombres: [
 
 ---
 
+### El signo `vu`, en tres cartas · 27 de diciembre de 2026
+
+![Cuatro recortes ampliados: a, «vu» pequeño y alzado del f. 259r; b, «vu» de tamaño normal del f. 324r; c, un signo tachado y retocado del f. 566v; d, «zu» del mismo f. 566v, con la cola hacia abajo](docs/img/formas_vu.jpg)
+
+*a) f. 259r, renglón 6 (1572); b) f. 324r, renglón 14 (1573); c) f. 566v, renglón 3 (1573); d) «zu» en el f. 566v, renglón 1. Fotos: Biblioteca Nacional de España, Mss/783, CC BY 4.0; recortadas, ampliadas y montadas.*
+
+- **Lo pidió Cyphersolver:** en 1572 `vu` es «Corfú» y en 1573 se leyó «dinero». ¿Hay alguna marca que separe dos signos?
+- **No hemos visto ninguna marca** (comprobado en las fotos). En el f. 259r (a) el signo va más pequeño y alzado; en el f. 324r (b), de tamaño normal. Son manos distintas: eso solo no separa dos signos.
+- **«Corfú» es seguro y «dinero» no.** En el f. 259r lo da el descifrado de la época. En el f. 324r, «dinero» sale solo del sentido y del orden alfabético.
+- **El del f. 566v no está claro** (c). Está tachado y retocado, y su primer trazo baja con una cola, como el `zu` («embajador») de la misma hoja (d). Puede que el secretario corrigiera un `zu` en `vu`. El margen dice «…neros y presentes», que apoya «dineros», pero no sirve de prueba limpia del signo.
+- **Sigue abierto** (NO VERIFICADO): o la tabla cambió `vu` entre 1572 y 1573, o «dinero» está mal leído.
+
+---
+
 ### La clave de 1573 lee una carta de 1572 · 27 de diciembre de 2026
 
 ![Tres renglones de la carta de Guzmán de Silva: números en cifra y, encima de cada renglón, el descifrado de la época: y no an faltado algunos que an pensa[do], a V. Ex.a ... sino el haver resentido, otra diligencia como eran obligados](docs/img/f259.jpg)
