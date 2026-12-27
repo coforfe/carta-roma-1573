@@ -10,7 +10,7 @@
 
 ## Resumen ejecutivo
 
-*Última actualización: 26 de diciembre de 2026, tras transcribir enteras las cartas de Guzmán de Silva.*
+*Última actualización: 27 de diciembre de 2026, tras la prueba 3 en una carta de 1572.*
 
 El 9 de marzo de 1573 don Juan de Zúñiga, embajador de Felipe II en Roma, escribió a don Juan de Austria una carta casi toda en cifra. Se conserva en la Biblioteca Nacional de España (Mss/783, f. 324r). Hemos buscado lecturas anteriores y no hemos encontrado ninguna, sin agotar la búsqueda; no se ha mirado en archivos.
 
@@ -149,6 +149,23 @@ Con las dudas, la versión en castellano de hoy y las notas sobre los nombres: [
 
 ---
 
+### La clave de 1573 lee una carta de 1572 · 27 de diciembre de 2026
+
+![Tres renglones de la carta de Guzmán de Silva: números en cifra y, encima de cada renglón, el descifrado de la época: y no an faltado algunos que an pensa[do], a V. Ex.a ... sino el haver resentido, otra diligencia como eran obligados](docs/img/f259.jpg)
+
+*Carta de Guzmán de Silva a don Juan de Austria, Venecia, 12 de septiembre de 1572, f. 259r. Encima de cada renglón de números, el descifrado de la época. Foto: Biblioteca Nacional de España, Mss/783, CC BY 4.0; recortada.*
+
+**En una frase:** la clave sirve también en una carta escrita seis meses antes, que no se había usado para hacerla.
+
+- **Prueba 3, con predicción guardada antes de copiar los signos.** Con la clave cerrada de la prueba 1, sin tocar nada, sale el 70 % de las letras del descifrado de la época; se pedía el 70 %. Con la clave ampliada, el 89 %. La mejor de 200 claves barajadas llega al 12 %.
+- **Los dos últimos renglones no llevan descifrado** y se leen solo con la clave: «es menester llevar todas estas, porque son naturales en las repúblicas».
+- **Valores nuevos, inferidos:** `vo` «diligencia», 106 «razón» y los números con dos puntos encima (`14:` nu, `4:` de). Hay tres signos que parecen nulos.
+- **Una duda nueva:** en 1572 el signo `vu` es «Corfú», y en 1573 parecía «dinero». Puede que la tabla cambiara ese signo entre una carta y otra.
+
+**Lo que no se puede afirmar.** Que la comprobación sea ciega del todo. El descifrado de la época estaba a la vista al copiar los signos, y quien copiaba ya conocía la clave.
+
+---
+
 ### Las cartas de Guzmán de Silva, enteras · 26 de diciembre de 2026
 
 ![Arriba, el final de un renglón de la carta de Zúñiga: su negocio y del dinero. Debajo, un renglón tachado de Guzmán de Silva: de sacarle mas dineros y presentes. Más abajo, dos trozos del margen: de sacarle m, neros y presentes](docs/img/dinero.jpg)
@@ -207,6 +224,7 @@ Con las dudas, la versión en castellano de hoy y las notas sobre los nombres: [
 |:---:|:---|:---|
 | 1 | ¿Lee la clave cerrada la parte reservada de la carta de Padilla? | **Sí**: parecido de 0,80; hacía falta 0,70, y la mejor clave barajada da 0,33 |
 | 2 | ¿Da la misma clave castellano en la carta de Zúñiga? | **Sí**: nota de -2,22; la mejor de 200 barajadas da -2,48, y la carta de Padilla, -2,04. Sin predicción guardada |
+| 3 | ¿Lee la clave cerrada la carta de Guzmán de Silva de 1572 (f. 259)? | **Sí**: 0,70 de las letras del descifrado de la época con la clave cerrada (hacía falta 0,70), 0,89 con la ampliada; la mejor barajada da 0,12 |
 
 La nota de la prueba 2 mide cuánto se parecen las secuencias de letras a las del castellano del *Quijote*: cuanto más cerca de 0, más castellano. No se calcula igual que en el proyecto de Gandía y no se puede comparar con la de allí.
 

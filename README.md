@@ -10,7 +10,7 @@
 
 ## Executive summary
 
-*Last updated: 26 December 2026, after the full transcription of Guzmán de Silva's letters.*
+*Last updated: 27 December 2026, after test 3 on a letter of 1572.*
 
 On 9 March 1573 Don Juan de Zúñiga, Philip II's ambassador in Rome, wrote Don John of Austria a letter that is almost entirely in cipher. It is kept at the Biblioteca Nacional de España (Mss/783, f. 324r). We looked for earlier readings and found none, though the search was not exhaustive; archives have not been searched.
 
@@ -149,6 +149,23 @@ With the doubts and the notes on names: [reading in English](lectura_carta_roma_
 
 ---
 
+### The 1573 key reads a letter of 1572 · 27 December 2026
+
+![Three lines of Guzmán de Silva's letter: cipher numbers and, above each line, the decipherment of the time: y no an faltado algunos que an pensa[do], a V. Ex.a ... sino el haver resentido, otra diligencia como eran obligados](docs/img/f259.jpg)
+
+*Guzmán de Silva to Don John of Austria, Venice, 12 September 1572, f. 259r. Above each line of numbers, the decipherment of the time. Photo: Biblioteca Nacional de España, Mss/783, CC BY 4.0; cropped.*
+
+**In one sentence:** the key also works in a letter written six months earlier, which was not used to build it.
+
+- **Test 3, with a prediction saved before the signs were copied.** The closed key of test 1, unchanged, recovers 70 % of the letters of the decipherment of the time; 70 % was required. The enlarged key recovers 89 %. The best of 200 shuffled keys reaches 12 %.
+- **The last two lines carry no decipherment** and are read with the key alone: "es menester llevar todas estas, porque son naturales en las repúblicas" ("all of these must be taken, for they are natural in republics").
+- **New values, inferred:** `vo` "diligencia", 106 "razón", and the numbers with two dots above (`14:` nu, `4:` de). Three signs look like nulls.
+- **A new doubt:** in 1572 the sign `vu` is "Corfu", while in 1573 it seemed to be "dinero" (money). The table may have changed that sign between the two letters.
+
+**What cannot be claimed.** That the test was fully blind. The decipherment of the time was in view while the signs were copied, and the copyist already knew the key.
+
+---
+
 ### Guzmán de Silva's letters in full · 26 December 2026
 
 ![Above, the end of a line in Zúñiga's letter: su negocio y del dinero. Below it, a crossed-out line by Guzmán de Silva: de sacarle mas dineros y presentes. Further down, two pieces of the margin: de sacarle m, neros y presentes](docs/img/dinero.jpg)
@@ -207,6 +224,7 @@ With the doubts and the notes on names: [reading in English](lectura_carta_roma_
 |:---:|:---|:---|
 | 1 | Does the closed key read the passage set aside from Padilla's letter? | **Yes**: similarity 0.80; 0.70 was required, and the best shuffled key gives 0.33 |
 | 2 | Does the same key give Spanish in Zúñiga's letter? | **Yes**: score -2.22; the best of 200 shuffled keys gives -2.48, and Padilla's letter, -2.04. No saved prediction |
+| 3 | Does the closed key read Guzmán de Silva's letter of 1572 (f. 259)? | **Yes**: 0.70 of the letters of the decipherment of the time with the closed key (0.70 required), 0.89 with the enlarged key; the best shuffled key gives 0.12 |
 
 The score in test 2 measures how closely the sequences of letters resemble the Spanish of *Don Quixote*: the closer to 0, the more Spanish. It is not computed as in the Gandía project and cannot be compared with the score there.
 
