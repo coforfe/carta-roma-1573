@@ -48,6 +48,7 @@ Es un proyecto hermano de las cartas de 1575 de [París](https://github.com/cofo
 
 <table align="center">
 <tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Retrato_de_Juan_de_Z%C3%BA%C3%B1iga.jpg"><img src="docs/img/retratos/1573_juan_de_zuniga.jpg" width="110" alt="Retrato de Juan de Zúñiga"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Juan_de_Z%C3%BA%C3%B1iga_y_Reques%C3%A9ns">Juan de Zúñiga</a></b><br>escribe</sub></td>
 <td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:John_of_Austria_portrait.jpg"><img src="docs/img/retratos/1573_don_juan_de_austria.jpg" width="110" alt="Retrato de Don Juan de Austria"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Juan_de_Austria">Don Juan de Austria</a></b><br>recibe la carta</sub></td>
 </tr>
 </table>
@@ -82,6 +83,7 @@ Es un proyecto hermano de las cartas de 1575 de [París](https://github.com/cofo
 
 Los retratos vienen de [Wikimedia Commons](https://commons.wikimedia.org/), recortados y reducidos. No todos son de la época de la carta. Autor, fecha e identificación son los que da Commons.
 
+- **Juan de Zúñiga:** grabado anónimo del libro de Parrino sobre los virreyes de Nápoles, hacia 1692-1694, más de un siglo posterior a la carta; Biblioteca Nacional de España. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Retrato_de_Juan_de_Z%C3%BA%C3%B1iga.jpg)
 - **Don Juan de Austria:** Alonso Sánchez Coello, 1567. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:John_of_Austria_portrait.jpg)
 - **El nuncio Facchinetti:** anónimo, según Hieronymus Wierix, principios del siglo XVII; Museo del Duomo de Fidenza. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Portrait_of_Pope_Innocent_IX_%28Fidenza_Cathedral_Museum_-_Museo_del_Duomo_di_Fidenza,_Fidenza%29.jpg)
 
