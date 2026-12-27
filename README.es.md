@@ -64,6 +64,12 @@ Es un proyecto hermano de las cartas de 1575 de [París](https://github.com/cofo
 
 **Qué preocupaba.** Que la alianza se rompiera por la desconfianza. Algunos venecianos pensaban que a don Juan no lo detenía el mal tiempo, sino el enfado porque no lo habían esperado en Corfú. «Como son muchos y sospechosos, qualquiera cosa les mue[ve]», escribe Guzmán. Como nadie se lo había dicho a él abiertamente, prefirió no dar explicaciones y se lo contó al nuncio, que habló con ellos y los calmó. La flota había salido por fin de Corfú el 8 de septiembre, cuatro días antes de esta carta. La campaña fracasó ante Navarino, y en marzo Venecia firmó la paz por su cuenta.
 
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Pope_Innocent_IX_(Fidenza_Cathedral_Museum_-_Museo_del_Duomo_di_Fidenza,_Fidenza).jpg"><img src="docs/img/retratos/1572_nuncio_facchinetti.jpg" width="110" alt="Retrato de El nuncio Facchinetti"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Inocencio_IX">El nuncio Facchinetti</a></b><br>aquí, ya papa, Inocencio IX</sub></td>
+</tr>
+</table>
+
 - *Escribe:* **[Diego Guzmán de Silva](https://es.wikipedia.org/wiki/Diego_Guzm%C3%A1n_de_Silva)**, embajador de Felipe II en Venecia.
 - *Recibe:* **[don Juan de Austria](https://es.wikipedia.org/wiki/Juan_de_Austria)**, hermanastro de Felipe II y jefe de la flota aliada.
 - *Se menciona a:* «estos señores», el gobierno de Venecia; y el **[nuncio](https://es.wikipedia.org/wiki/Inocencio_IX)**, el embajador del papa en Venecia, Giovanni Antonio Facchinetti, que años después fue el papa Inocencio IX.
@@ -77,6 +83,7 @@ Es un proyecto hermano de las cartas de 1575 de [París](https://github.com/cofo
 Los retratos vienen de [Wikimedia Commons](https://commons.wikimedia.org/), recortados y reducidos. No todos son de la época de la carta. Autor, fecha e identificación son los que da Commons.
 
 - **Don Juan de Austria:** Alonso Sánchez Coello, 1567. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:John_of_Austria_portrait.jpg)
+- **El nuncio Facchinetti:** anónimo, según Hieronymus Wierix, principios del siglo XVII; Museo del Duomo de Fidenza. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Portrait_of_Pope_Innocent_IX_%28Fidenza_Cathedral_Museum_-_Museo_del_Duomo_di_Fidenza,_Fidenza%29.jpg)
 
 </details>
 

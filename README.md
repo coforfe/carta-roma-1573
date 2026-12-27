@@ -64,6 +64,12 @@ It is a sister project of the letters of 1575 from [Paris](https://github.com/co
 
 **What was worrying them.** That distrust might break the alliance. Some Venetians thought that what held Don John back was not bad weather but anger that they had not waited for him at Corfu. “As they are many and suspicious, anything moves them”, Guzmán writes. As nobody had said it to him openly, he chose not to offer explanations and told the nuncio, who spoke to them and calmed them. The fleet had at last left Corfu on 8 September, four days before this letter. The campaign failed at Navarino, and in March Venice signed a separate peace.
 
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Pope_Innocent_IX_(Fidenza_Cathedral_Museum_-_Museo_del_Duomo_di_Fidenza,_Fidenza).jpg"><img src="docs/img/retratos/1572_nuncio_facchinetti.jpg" width="110" alt="Portrait of The nuncio, Facchinetti"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Pope_Innocent_IX">The nuncio, Facchinetti</a></b><br>here, already Pope Innocent IX</sub></td>
+</tr>
+</table>
+
 - *Writer:* **[Diego Guzmán de Silva](https://en.wikipedia.org/wiki/Diego_Guzm%C3%A1n_de_Silva)**, Philip II's ambassador in Venice.
 - *Recipient:* **[Don John of Austria](https://en.wikipedia.org/wiki/John_of_Austria)**, Philip II's half-brother and commander of the allied fleet.
 - *Mentioned:* “these lords”, the government of Venice; and the **[nuncio](https://en.wikipedia.org/wiki/Pope_Innocent_IX)**, the pope's ambassador in Venice, Giovanni Antonio Facchinetti, who years later became Pope Innocent IX.
@@ -77,6 +83,7 @@ It is a sister project of the letters of 1575 from [Paris](https://github.com/co
 The portraits come from [Wikimedia Commons](https://commons.wikimedia.org/), cropped and reduced. Not all of them are from the time of the letter. Artist, date and identification are those given by Commons.
 
 - **Don John of Austria:** Alonso Sánchez Coello, 1567. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:John_of_Austria_portrait.jpg)
+- **The nuncio, Facchinetti:** anonymous, after Hieronymus Wierix, early 17th century; Fidenza Cathedral Museum. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Portrait_of_Pope_Innocent_IX_%28Fidenza_Cathedral_Museum_-_Museo_del_Duomo_di_Fidenza,_Fidenza%29.jpg)
 
 </details>
 
